@@ -13,11 +13,11 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
 try:
-    from backend.parse.parser import parse_logs, compute_sessions, Event, StartupAttempt
+    from backend.parse.parser import parse_logs_with_stats, compute_sessions, Event, StartupAttempt
 except ModuleNotFoundError as exc:  # rodando de dentro da pasta backend/
     if exc.name != "backend":
         raise
-    from parse.parser import parse_logs, compute_sessions, Event, StartupAttempt
+    from parse.parser import parse_logs_with_stats, compute_sessions, Event, StartupAttempt
 
 # ---------------------------------------------------------------------------
 # Configuracao de caminhos (sobrescrevivel por variavel de ambiente,
@@ -69,6 +69,7 @@ _state = {
     "warnings": [],       # list[str]
     "last_refresh": None, # datetime
     "files": [],          # list[str]
+    "duplicate_events": 0,  # eventos repetidos descartados no ultimo parse
 }
 
 
@@ -82,13 +83,15 @@ def _refresh():
                 "Confira o volume montado no docker-compose.yml."
             ]
             _state["files"] = []
+            _state["duplicate_events"] = 0
             _state["last_refresh"] = datetime.now()
             return
-        events, startups, warnings = parse_logs(LOGS_DIR)
+        events, startups, warnings, stats = parse_logs_with_stats(LOGS_DIR)
         _state["events"] = events
         _state["startups"] = startups
         _state["warnings"] = warnings
         _state["files"] = sorted({e.source_file for e in events} | {s.file for s in startups})
+        _state["duplicate_events"] = stats.get("duplicate_events", 0)
         _state["last_refresh"] = datetime.now()
 
 
@@ -153,6 +156,7 @@ def status():
         "date_max": max(dates).isoformat() if dates else None,
         "last_refresh": _state["last_refresh"].isoformat() if _state["last_refresh"] else None,
         "parser_warnings": _state["warnings"],
+        "duplicate_events": _state["duplicate_events"],
         "logs_dir": str(LOGS_DIR),
     }
 

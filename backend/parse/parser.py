@@ -42,8 +42,12 @@ LOG_LEVEL_WORDS = {"INFO", "WARN", "ERROR", "FATAL", "DEBUG", "TRACE"}
 # arquivos rotacionados do Minecraft puro: 2024-06-10-1.log.gz / 2024-06-10-1.log
 ROTATED_NAME_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-(\d+)\.log(\.gz)?$")
 
-# arquivos do painel AMP: AMPLOG_2026-11-23_00-00-00.log
-AMP_NAME_RE = re.compile(r"^AMPLOG_(\d{4}-\d{2}-\d{2})_\d{2}-\d{2}-\d{2}\.log(\.gz)?$", re.IGNORECASE)
+# arquivos do painel AMP: AMPLOG_2026-11-23_00-00-00.log (nome antigo) ou
+# AMPLOG_2026-11-23 00-00-00.log (formato real, com espaco antes da hora)
+AMP_NAME_RE = re.compile(
+    r"^AMPLOG_(\d{4}-\d{2}-\d{2})[ _]\d{2}-\d{2}-\d{2}\.log(\.gz)?$",
+    re.IGNORECASE,
+)
 
 CHAT_RE = re.compile(r"^<([^>]+)>\s?(.*)$")                 # vanilla: <Jogador> msg
 AMP_CHAT_RE = re.compile(r"^([^:]+): (.*)$")                  # AMP:     Jogador: msg
@@ -130,17 +134,28 @@ class StartupAttempt:
         }
 
 
-def _file_date(path: Path) -> date:
-    """Descobre a data 'base' de um arquivo de log a partir do nome."""
+def _file_date_info(path: Path) -> tuple[date, Optional[str]]:
+    """Descobre a data 'base' do arquivo e, quando precisou usar mtime, um aviso.
+
+    A data vem sempre do nome (AMP ou rotacionado do vanilla). Somente
+    `latest.log` e aceito sem data no nome; qualquer outro nome cai no mtime
+    como estimativa e gera aviso, para nao esconder datas erradas.
+    """
     m = AMP_NAME_RE.match(path.name)
     if m:
-        return datetime.strptime(m.group(1), "%Y-%m-%d").date()
+        return datetime.strptime(m.group(1), "%Y-%m-%d").date(), None
     m = ROTATED_NAME_RE.match(path.name)
     if m:
-        return datetime.strptime(m.group(1), "%Y-%m-%d").date()
-    # latest.log (ou qualquer outro nome sem data no proprio nome): usa a
-    # data de modificacao do arquivo como melhor estimativa do dia coberto.
-    return datetime.fromtimestamp(path.stat().st_mtime).date()
+        return datetime.strptime(m.group(1), "%Y-%m-%d").date(), None
+    fallback = datetime.fromtimestamp(path.stat().st_mtime).date()
+    if path.name.lower() == "latest.log":
+        return fallback, None
+    return fallback, f"nome de arquivo sem data reconhecida: {path.name} (usando mtime)"
+
+
+def _file_date(path: Path) -> date:
+    """Descobre a data 'base' de um arquivo de log a partir do nome."""
+    return _file_date_info(path)[0]
 
 
 def _open_text(path: Path):
@@ -208,22 +223,46 @@ def _classify_message(thread: str, message: str):
     return None, None, {}
 
 
-def parse_logs(logs_dir: Path) -> tuple[list[Event], list[StartupAttempt], list[str]]:
+def parse_logs_with_stats(
+    logs_dir: Path,
+) -> tuple[list[Event], list[StartupAttempt], list[str], dict]:
     """Le todos os arquivos de log da pasta e retorna:
     - lista de eventos ordenada cronologicamente
     - lista de tentativas de inicializacao (boot) com seus problemas
     - lista de avisos do proprio parser (arquivos ilegiveis etc.)
+    - estatisticas do parsing (ex.: eventos duplicados ignorados)
     """
     events: list[Event] = []
     startups: list[StartupAttempt] = []
     parser_warnings: list[str] = []
+    seen_events: set[tuple] = set()
+    seen_startups: set[tuple] = set()
+    dup_count = 0
+
+    def add_event(ev: Event) -> bool:
+        """Adiciona o evento se ainda nao foi visto e diz se entrou.
+
+        Arquivos rotacionados do AMP se sobrepoem em restarts, entao a mesma
+        linha pode aparecer em dois arquivos. A chave e exatamente a
+        identidade do evento; a primeira ocorrencia vence.
+        """
+        nonlocal dup_count
+        key = (ev.ts, ev.type, ev.player, ev.message, ev.level)
+        if key in seen_events:
+            dup_count += 1
+            return False
+        seen_events.add(key)
+        events.append(ev)
+        return True
 
     for path in discover_log_files(logs_dir):
         try:
-            base_date = _file_date(path)
+            base_date, date_warning = _file_date_info(path)
         except Exception as e:
             parser_warnings.append(f"Nao foi possivel determinar a data de {path.name}: {e}")
             continue
+        if date_warning:
+            parser_warnings.append(date_warning)
 
         current_boot: Optional[StartupAttempt] = None
         boot_counter = 0
@@ -253,11 +292,18 @@ def parse_logs(logs_dir: Path) -> tuple[list[Event], list[StartupAttempt], list[
                     # --- deteccao de boot (inicializacao) ---
                     if STARTING_RE.match(message):
                         boot_counter += 1
-                        current_boot = StartupAttempt(
+                        attempt = StartupAttempt(
                             file=path.name, batch=boot_counter, start_ts=ts,
                             done_ts=None, success=False, seconds=None, problems=[],
                         )
-                        startups.append(current_boot)
+                        startup_key = (attempt.file, attempt.batch, attempt.start_ts)
+                        if startup_key in seen_startups:
+                            # defensivo: mesmo boot repetido nao entra duas vezes
+                            current_boot = None
+                        else:
+                            seen_startups.add(startup_key)
+                            startups.append(attempt)
+                            current_boot = attempt
                     elif current_boot is not None:
                         dm = DONE_RE.match(message)
                         if dm:
@@ -273,13 +319,12 @@ def parse_logs(logs_dir: Path) -> tuple[list[Event], list[StartupAttempt], list[
                             level=level, source_file=path.name,
                             startup_batch=current_boot.batch if current_boot else None,
                         )
-                        events.append(ev)
-                        if current_boot is not None:
+                        if add_event(ev) and current_boot is not None:
                             current_boot.problems.append(ev)
                         continue
 
                     if STOPPING_RE.match(message):
-                        events.append(Event(
+                        add_event(Event(
                             ts=ts, type="server", player=None,
                             message="Servidor parado", level="INFO",
                             source_file=path.name,
@@ -287,7 +332,7 @@ def parse_logs(logs_dir: Path) -> tuple[list[Event], list[StartupAttempt], list[
                         continue
 
                     if DONE_RE.match(message):
-                        events.append(Event(
+                        add_event(Event(
                             ts=ts, type="server", player=None,
                             message=f"Servidor iniciado ({message})", level="INFO",
                             source_file=path.name,
@@ -297,7 +342,7 @@ def parse_logs(logs_dir: Path) -> tuple[list[Event], list[StartupAttempt], list[
                     # --- classificacao de jogo (chat/join/leave/conquista/morte) ---
                     kind, player, extra = _classify_message(thread, message)
                     if kind:
-                        events.append(Event(
+                        add_event(Event(
                             ts=ts, type=kind, player=player, message=message,
                             level="INFO", extra=extra, source_file=path.name,
                         ))
@@ -309,7 +354,17 @@ def parse_logs(logs_dir: Path) -> tuple[list[Event], list[StartupAttempt], list[
             # arquivo acabou no meio de um boot: trata como falha (crash ou log cortado)
             current_boot.success = False
 
+    if dup_count:
+        parser_warnings.append(f"{dup_count} eventos duplicados ignorados")
+
     events.sort(key=lambda e: e.ts)
+    stats = {"duplicate_events": dup_count}
+    return events, startups, parser_warnings, stats
+
+
+def parse_logs(logs_dir: Path) -> tuple[list[Event], list[StartupAttempt], list[str]]:
+    """API publica: igual a parse_logs_with_stats, sem as estatisticas."""
+    events, startups, parser_warnings, _stats = parse_logs_with_stats(logs_dir)
     return events, startups, parser_warnings
 
 
