@@ -1,0 +1,60 @@
+# --- Logs (nunca commitar: contem chat, nomes de jogadores, IPs e caminhos) ---
+*.log
+*.log.gz
+*.log.txt
+*.log.*
+logs/
+sample-logs/
+crash-reports/
+*.crash
+
+# --- Dados privados gerados pelo app ---
+# links.json guarda os links que voce cadastrou no painel
+data/
+links.json
+
+# --- Segredos e configuracao local ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.secret
+secrets/
+credentials.*
+config.local.*
+docker-compose.override.yml
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# --- Node / build do frontend ---
+node_modules/
+dist/
+build/
+
+# --- Sistema operacional e editores ---
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
