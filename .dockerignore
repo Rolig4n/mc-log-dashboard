@@ -1,0 +1,9 @@
+# Nao precisa ir pro build: so o codigo do app interessa.
+__pycache__/
+*.pyc
+.git/
+.gitignore
+data/
+sample-logs/
+README.md
+docker-compose.yml

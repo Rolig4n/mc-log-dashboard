@@ -1,0 +1,1608 @@
+﻿[00:00:00] [Core Info] : Rollover from previous log file: /home/amp/.ampdata/instances/teste-servidor01/AMP_Logs/AMPLOG_2026-11-27 00-00-00.log
+[00:00:00] [System Activity/14]   : Creating Backup: Scheduled Backup
+[02:12:48] [Minecraft:sh170 Info/45] : Server woken from sleep by Login from 192.168.0.4
+[02:12:49] [Minecraft:sh170 Info/45] : Java located at /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
+[02:12:49] [Minecraft:sh170 Info/45] : Using 'Fabric' compatibility mode.
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[02:12:50] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+[02:12:50] [main/INFO]: Mappings not present!
+[02:12:50] [main/INFO]: Loading 43 mods:
+	- fabric-api 0.166.0+26.3
+	   |-- fabric-advancement-api-v1 1.0.1+38c7a2d55d
+	   |-- fabric-api-base 2.0.6+fcdff87f5d
+	   |-- fabric-api-lookup-api-v1 2.0.24+3434d6d95d
+	   |-- fabric-biome-api-v1 20.2.0+423307765d
+	   |-- fabric-block-api-v1 3.1.0+0ae6f9115d
+	   |-- fabric-block-getter-api-v2 2.0.9+3434d6d95d
+	   |-- fabric-command-api-v2 3.1.2+fcdff87f5d
+	   |-- fabric-content-registries-v0 15.0.7+74ed1ea55d
+	   |-- fabric-convention-tags-v2 4.10.5+187b64905d
+	   |-- fabric-crash-report-info-v1 1.0.7+fcdff87f5d
+	   |-- fabric-creative-tab-api-v1 5.0.22+fcdff87f5d
+	   |-- fabric-data-attachment-api-v1 2.2.34+99fb1a765d
+	   |-- fabric-data-generation-api-v1 27.4.3+187b64905d
+	   |-- fabric-debug-api-v1 1.0.5+5af7744b5d
+	   |-- fabric-dimensions-v1 5.1.20+5af7744b5d
+	   |-- fabric-entity-events-v1 6.0.4+3434d6d95d
+	   |-- fabric-events-interaction-v0 5.3.10+b9b88df45d
+	   |-- fabric-game-rule-api-v1 4.0.10+3434d6d95d
+	   |-- fabric-item-api-v1 14.8.1+8f511c9f5d
+	   |-- fabric-lifecycle-events-v1 4.1.9+ffef5f675d
+	   |-- fabric-loot-api-v3 4.0.9+4068fd645d
+	   |-- fabric-menu-api-v1 2.0.31+ed66f0a35d
+	   |-- fabric-message-api-v1 7.1.0+3e5b46335d
+	   |-- fabric-networking-api-v1 6.4.1+c58129785d
+	   |-- fabric-object-builder-api-v1 24.1.13+e2f63d3e5d
+	   |-- fabric-particles-v1 5.0.28+3434d6d95d
+	   |-- fabric-permission-api-v1 1.0.8+fcdff87f5d
+	   |-- fabric-recipe-api-v1 10.0.12+b9b88df45d
+	   |-- fabric-registry-sync-v0 8.0.5+1ca9f6365d
+	   |-- fabric-rendering-fluids-v1 6.0.6+3434d6d95d
+	   |-- fabric-resource-conditions-api-v1 6.2.1+fd3b1d565d
+	   |-- fabric-resource-loader-v0 3.3.27+4fc5413f5d
+	   |-- fabric-resource-loader-v1 3.1.0+5af7744b5d
+	   |-- fabric-serialization-api-v1 2.0.7+74ed1ea55d
+	   |-- fabric-tag-api-v1 2.1.11+fcdff87f5d
+	   |-- fabric-transfer-api-v1 8.0.27+c8357e785d
+	   \-- fabric-transitive-access-wideners-v1 8.1.17+e2f63d3e5d
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 25
+	- lithium 0.26.3+mc26.3
+	- minecraft 26.3
+[02:12:50] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[02:12:50] [main/INFO]: Loaded configuration file for Lithium: 170 options available, 0 override(s) found.
+[02:12:51] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[02:13:01] [main/WARN]: You specified a resource pack without providing a sha1 hash. Pack will be updated on the client only if you change the name of the pack.
+[02:13:01] [main/WARN]: resource-pack-id missing, using default of c489feb7-f26a-32c8-9e78-775b73640a39
+[02:13:01] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[02:13:01] [main/WARN]: Error reading pack metadata, attempting fallback type
+com.google.gson.JsonParseException: Pack declares support for version newer than 81, but is missing mandatory fields min_format and max_format
+	at knot//com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287)
+	at knot//net.minecraft.server.packs.resources.ResourceMetadata$2.getSection(ResourceMetadata.java:40)
+	at knot//net.minecraft.server.packs.AbstractPackMetadataResources.getMetadataSection(AbstractPackMetadataResources.java:26)
+	at knot//net.minecraft.server.packs.repository.Pack.readPackMetadata(Pack.java:58)
+	at knot//net.minecraft.server.packs.repository.Pack.readMetaAndCreate(Pack.java:43)
+	at knot//net.minecraft.server.packs.repository.FolderRepositorySource.lambda$loadPacks$0(FolderRepositorySource.java:63)
+	at knot//net.minecraft.server.packs.repository.FolderRepositorySource.discoverPacks(FolderRepositorySource.java:94)
+	at knot//net.minecraft.server.packs.repository.FolderRepositorySource.loadPacks(FolderRepositorySource.java:59)
+	at knot//net.minecraft.server.packs.repository.PackRepository.discoverAvailable(PackRepository.java:43)
+	at knot//net.minecraft.server.packs.repository.PackRepository.reload(PackRepository.java:36)
+	at knot//net.minecraft.server.MinecraftServer.configurePackRepository(MinecraftServer.java:1561)
+	at knot//net.minecraft.server.WorldLoader$PackConfig.createResourceManager(WorldLoader.java:87)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at knot//net.minecraft.util.Util.blockUntilDone(Util.java:1118)
+	at knot//net.minecraft.util.Util.blockUntilDone(Util.java:1106)
+	at knot//net.minecraft.server.Main.main(Main.java:177)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23)
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69)
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69)
+[02:13:04] [Worker-Main-3/INFO]: Loaded 1866 advancements
+[02:13:04] [main/ERROR]: Failed to load function sleep:app/tick_sprint_stop
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 116: ...hes 1 run <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323)
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791)
+	at knot//net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$1(SimpleReloadInstance.java:51)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1753)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1745)
+	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 116: ...hes 1 run <--[HERE]
+	at knot//net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:81)
+	at knot//net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:85)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	... 8 more
+[02:13:04] [main/INFO]: Applied 0 biome modifications to 0 of 67 new biomes in 2.287 ms
+[02:13:04] [Server thread/INFO]: Starting minecraft server version 26.3
+[02:13:04] [Server thread/INFO]: Loading properties
+[02:13:04] [Server thread/INFO]: Default game type: SURVIVAL
+[02:13:04] [Server thread/INFO]: Generating keypair
+[02:13:05] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[02:13:05] [Server thread/INFO]: Preparing level "world"
+[02:13:06] [Server thread/INFO]: Loading 0 persistent chunks...
+[02:13:06] [Server thread/INFO]: Time elapsed: 13 ms
+[02:13:06] [Server thread/INFO]: Done (0.752s)! For help, type "help"
+[02:13:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[02:13:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[02:13:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[02:13:16] [User Authenticator #1/INFO]: UUID of player Linus_501512 is 354dbb22-cbfa-40b8-a1bf-91d4395b270e
+[02:13:20] [Server thread/INFO]: Linus_501512[/192.168.0.4:48546] logged in with entity id 150 at (-740.0269993077858, 70.0, 647.4686944120339)
+[02:13:20] [Server thread/INFO]: Linus_501512 joined the game
+[02:14:00] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[02:14:00] [Server thread/INFO]: spark tps<--[HERE]
+[02:14:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:14:25] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:15:13] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:15:36] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:15:56] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:16:06] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:16:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:16:29] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:16:40] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:16:56] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:18:56] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:19:51] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:20:02] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:20:23] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:20:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:20:47] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:20:57] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:22:00] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:22:29] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:23:10] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:23:21] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:23:37] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:23:47] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:29:07] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:29:20] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:30:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:30:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:31:11] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:31:30] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:31:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:31:58] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:32:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:43:59] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:47:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:47:27] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:47:37] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:47:48] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:48:07] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:48:57] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:49:12] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:49:23] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:49:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:49:44] [User Authenticator #2/INFO]: UUID of player RamfestosBR is 69d47fcd-ed9b-4448-b7d3-d25afc23f81b
+[02:49:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:49:47] [Server thread/INFO]: RamfestosBR[/192.168.0.4:37346] logged in with entity id 23570 at (1282.300000011921, 31.0, -229.30854745810518)
+[02:49:47] [Server thread/INFO]: RamfestosBR joined the game
+[02:49:57] [Core:sh170 Chat/21]   : RamfestosBR: Salve
+[02:50:02] [Core:sh170 Chat/35]   : Linus_501512: olá
+[02:50:10] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:50:14] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[02:50:21] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:51:01] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[02:51:36] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:51:46] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:52:01] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[02:52:18] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[02:52:52] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:53:00] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[02:53:11] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:53:39] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:53:51] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[02:54:33] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[02:54:55] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[02:55:06] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:55:17] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:55:38] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:55:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:56:10] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[02:56:42] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[02:57:03] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=1229, y=62, z=-276} BlockPos{x=1229, y=61, z=-276}
+[02:57:08] [Server thread/INFO]: RamfestosBR drowned
+[02:57:09] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[02:59:18] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[02:59:33] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[02:59:45] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:00:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:00:39] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:00:51] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:01:13] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:01:17] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:01:30] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:01:46] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:02:04] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:02:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:02:38] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:03:03] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:03:28] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:03:56] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:04:19] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:05:52] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:06:12] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:06:14] [Server thread/WARN]: Linus_501512 moved wrongly!
+[03:08:01] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:08:48] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:09:01] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:10:19] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:11:17] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:11:28] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! 6.165658338143658,0.0,8.278064047427506
+[03:11:28] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! 6.440103648070362,0.0,8.567277857749104
+[03:11:28] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! 6.715984241761703,0.0,8.855243418448481
+[03:11:40] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! 3.634077051685722,0.0,9.583014231239304
+[03:11:40] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! 3.611128692627517,0.0,9.967418428639576
+[03:11:40] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! 3.5790988691956045,0.0,10.351730335466982
+[03:11:40] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! 3.5385139351483303,0.0,10.735843845793624
+[03:11:40] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! 3.4898889791359125,0.0,11.119672442236606
+[03:11:49] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.6592787031856915,0.0,10.05426234874949
+[03:11:49] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.761558648428263,0.0,10.440964748917395
+[03:11:49] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.863838593563969,0.0,10.82766714913214
+[03:11:49] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.9661185386036095,0.0,11.214369549389176
+[03:11:49] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -3.0683984835566207,0.0,11.601071949683956
+[03:11:49] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -3.1706784284317564,0.0,11.987774350012842
+[03:11:49] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -3.272958373236861,0.0,12.37447675037265
+[03:11:49] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -3.3752383179788694,0.0,12.761179150759745
+[03:11:49] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -3.477518262664148,0.0,13.14788155117185
+[03:11:50] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.659278559634572,0.0,10.05426241167197
+[03:11:50] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.7622316722244022,0.0,10.440780462558905
+[03:11:50] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.8670610711146765,0.0,10.826749877285238
+[03:11:50] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.9695615509456275,0.0,9.913020580864668
+[03:11:50] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -3.119068089395455,0.0,10.279977709881678
+[03:11:50] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -3.2659817315878854,0.0,10.648282325668333
+[03:11:50] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -3.4107184976238614,0.0,11.017748408345142
+[03:11:50] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -3.5536416800049437,0.0,11.388211542609042
+[03:12:05] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:12:18] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:12:32] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:12:38] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! 2.116875683093781,0.0,10.18207463765475
+[03:12:38] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! 2.1982939786248608,0.0,10.573692892944564
+[03:12:38] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! 2.279712274156509,0.0,10.965311148234377
+[03:12:38] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! 2.3611305696887257,0.0,11.356929403524191
+[03:12:38] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! 2.442548865221397,0.0,11.748547658814005
+[03:12:38] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! 2.5239671607545233,0.0,12.140165914103818
+[03:12:38] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.361130570510909,0.0,-11.356929403391405
+[03:12:38] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.361130570510909,0.0,-11.356929403391405
+[03:12:39] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.361130570510909,0.0,-11.356929403391405
+[03:12:39] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.361130570510909,0.0,-11.356929403391405
+[03:12:39] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.361130570510909,0.0,-11.356929403391405
+[03:12:39] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.361130570510909,0.0,-11.356929403391405
+[03:12:39] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.2797122749741447,0.0,-10.9653111481025
+[03:12:39] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.1982939794373806,0.0,-10.573692892813597
+[03:12:39] [Server thread/WARN]: Birch Boat (vehicle of Linus_501512) moved too quickly! -2.1168756839006164,0.0,-10.182074637524693
+[03:12:44] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:12:57] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:13:10] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:13:31] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:15:06] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:15:08] [Server thread/INFO]: RamfestosBR has made the advancement [Acquire Hardware]
+[03:15:18] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:15:25] [Server thread/INFO]: Linus_501512 has made the advancement [The Parrots and the Bats]
+[03:15:38] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:16:01] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:16:30] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:16:59] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:17:10] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:17:20] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:17:36] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:17:36] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:17:49] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:17:59] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:18:05] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:18:11] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:18:29] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:18:35] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:18:43] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:18:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:18:59] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:19:17] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:19:20] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:19:31] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:19:36] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:19:46] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:20:08] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:20:53] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:21:14] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:21:25] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:21:55] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:24:41] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:25:45] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:26:06] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:27:01] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:27:53] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:28:19] [Server thread/ERROR]: Unknown structure start: lunareclipse.watching:sand_pyramid/base
+[03:28:19] [Server thread/ERROR]: Unknown structure start: lunareclipse.watching:letter/base
+[03:28:31] [Server thread/ERROR]: Unknown structure start: lunareclipse.watching:mossy_pyramid/base
+[03:29:01] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:29:53] [Server thread/INFO]: Player RamfestosBR standing on air - force-sending blocks below
+[03:30:42] [Server thread/INFO]: RamfestosBR lost connection: Disconnected
+[03:30:42] [Server thread/INFO]: RamfestosBR left the game
+[03:42:20] [Server thread/ERROR]: Unknown structure start: lunareclipse.watching:wooden_cross/base
+[03:42:22] [Server thread/ERROR]: Unknown structure start: lunareclipse.watching:mossy_pyramid/base
+[03:42:22] [Server thread/ERROR]: Unknown structure start: lunareclipse.watching:mossy_pyramid/base
+[03:42:45] [Server thread/ERROR]: Unknown structure start: lunareclipse.watching:mossy_pyramid/base
+[03:42:52] [Server thread/ERROR]: Unknown structure start: lunareclipse.watching:wooden_cross/base
+[03:42:55] [Server thread/ERROR]: Unknown structure start: lunareclipse.watching:wooden_cross/base
+[03:42:55] [Server thread/ERROR]: Unknown structure start: lunareclipse.watching:mossy_pyramid/base
+[03:43:11] [Server thread/ERROR]: Unknown structure start: lunareclipse.watching:mossy_pyramid/base
+[03:43:29] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:43:41] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:43:57] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:43:59] [Server thread/ERROR]: Unknown structure start: lunareclipse.watching:mossy_pyramid/base
+[03:44:07] [Server thread/ERROR]: Unknown structure start: lunareclipse.watching:mossy_pyramid/base
+[03:44:12] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:44:35] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:44:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:45:05] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:45:23] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:45:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:46:23] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:46:41] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:48:38] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:48:48] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:49:02] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:49:22] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:49:42] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:50:07] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:50:21] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:50:36] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:51:36] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:51:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:53:20] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:53:32] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:53:46] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:55:06] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:55:20] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:55:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:55:52] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:56:11] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:56:30] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[03:57:00] [System Info/20]       : Checking for AMP updates...
+[03:57:00] [System Info/20]       : AMP is up to date.
+[03:58:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:01:17] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:02:17] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:03:04] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:03:24] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:03:43] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:04:13] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:04:28] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:04:46] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:06:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:07:43] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:07:54] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:08:25] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:09:04] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:09:53] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:12:09] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:16:48] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:17:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:17:47] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:18:01] [Server thread/INFO]: Linus_501512 has made the advancement [Those Were the Days]
+[04:18:32] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:19:15] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:23:18] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:23:31] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:23:46] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:24:03] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:24:39] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:24:50] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:25:41] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:26:04] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:26:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:27:12] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:27:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:28:22] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:28:32] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:28:44] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:28:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:29:07] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:29:37] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:31:27] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:31:38] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:31:53] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:32:05] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:32:30] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:32:46] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:33:06] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:33:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:33:35] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:33:57] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:34:18] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:34:56] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:35:23] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:35:50] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:36:02] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:36:12] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:37:40] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:37:53] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:38:13] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:38:49] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:39:58] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:40:56] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:41:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:42:09] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:42:33] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:44:22] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:44:38] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:44:53] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:46:20] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:46:48] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:47:23] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:47:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:47:49] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:48:17] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:48:35] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:49:41] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:51:42] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:52:03] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:52:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:52:27] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:52:38] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:53:13] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:53:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:54:01] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:54:22] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:54:44] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:54:54] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:55:13] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:55:58] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:56:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:56:51] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:57:03] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:57:31] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:57:47] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:58:13] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:58:25] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:58:57] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:59:10] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:59:27] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:59:40] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[04:59:51] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:00:27] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:00:40] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:00:51] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:01:03] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:01:18] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:01:33] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:01:57] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:02:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:03:25] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:03:39] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:03:50] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:04:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:04:43] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:05:18] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:05:50] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:07:00] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:07:50] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:08:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:08:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:09:06] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:09:27] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:10:04] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:10:38] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:10:56] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:12:43] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:13:28] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:14:30] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:14:59] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:15:31] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:17:37] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:18:57] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:20:37] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:21:00] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:22:15] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:22:26] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:22:53] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:26:13] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:26:32] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:26:47] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:27:18] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:28:04] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:28:32] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:29:32] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:30:06] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:31:24] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:31:35] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:31:51] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:32:12] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:35:19] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:35:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:37:13] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:37:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:37:48] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:37:58] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:38:50] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:39:06] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:39:37] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:40:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:40:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:40:57] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:41:17] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:41:50] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:42:24] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:43:32] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:45:42] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:47:30] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:49:51] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:51:42] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:52:29] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:54:59] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:55:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:56:04] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[05:59:08] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:00:37] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:01:45] [Server thread/INFO]: Linus_501512 lost connection: Timed out
+[06:01:45] [Server thread/INFO]: Linus_501512 left the game
+[06:01:45] [Server thread/WARN]: handleDisconnection() called twice
+[06:02:53] [User Authenticator #3/INFO]: UUID of player Linus_501512 is 354dbb22-cbfa-40b8-a1bf-91d4395b270e
+[06:02:56] [Server thread/INFO]: Linus_501512[/192.168.0.4:50358] logged in with entity id 303617 at (-740.566603607822, 70.0, 645.1028835567643)
+[06:02:56] [Server thread/INFO]: Linus_501512 joined the game
+[06:03:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:04:37] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:09:12] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:10:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:10:46] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:11:09] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:12:27] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:12:59] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:14:39] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:15:10] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:17:53] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:18:22] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:19:05] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:20:15] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:21:04] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:22:06] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:22:42] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:23:01] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:23:43] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:24:08] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:24:21] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:25:30] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:25:53] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:26:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:26:25] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:26:51] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:27:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:27:40] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:28:35] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:29:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:29:31] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:30:19] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:31:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:32:33] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:32:48] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:33:06] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:33:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:33:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:34:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:34:37] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:34:48] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:35:12] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:35:27] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:35:37] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:36:05] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:37:17] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:37:39] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:37:50] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:39:58] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:40:44] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:41:58] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:42:49] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:45:33] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:46:04] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:46:19] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:46:32] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:48:59] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:49:21] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:49:43] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:50:46] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:55:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:55:57] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:57:35] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:57:53] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:58:03] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:59:12] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:59:36] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:59:49] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[06:59:59] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:02:02] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:03:51] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:04:12] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:04:38] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:06:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:07:00] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:07:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:07:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:08:26] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:08:41] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:09:15] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:09:53] [Server thread/INFO]: Linus_501512 has made the advancement [Hot Stuff]
+[07:10:18] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:10:35] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:13:01] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:13:28] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:13:41] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:14:05] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:14:15] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:14:40] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:15:00] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:16:25] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:16:52] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:17:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:17:27] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:18:09] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:21:31] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:22:07] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:22:42] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:23:32] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:23:39] [Server thread/INFO]: Linus_501512 drowned
+[07:23:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:24:47] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:25:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:26:30] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:28:57] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:29:19] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:30:09] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:30:54] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:31:10] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:31:26] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:32:11] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:33:33] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:33:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:34:05] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:34:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:35:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:35:27] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:36:06] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:36:35] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:37:26] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:41:04] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:41:43] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:42:24] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:43:42] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:44:58] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:46:49] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:50:17] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:50:32] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:53:10] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:53:44] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[07:56:36] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:00:35] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:04:08] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:04:43] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:04:57] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:05:20] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:05:51] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:07:01] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:08:15] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:10:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:11:42] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:12:05] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:12:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:12:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:13:02] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:13:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:16:33] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:17:03] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:17:21] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:22:28] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:22:39] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:23:44] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:24:23] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:24:36] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:24:48] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:25:00] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:25:58] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:26:11] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:26:21] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:26:43] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:26:54] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:27:05] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:27:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:27:30] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:27:41] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:28:30] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:28:54] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:29:35] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:29:57] [Server thread/INFO]: Linus_501512 lost connection: Timed out
+[08:29:57] [Server thread/INFO]: Linus_501512 left the game
+[08:30:11] [User Authenticator #4/INFO]: UUID of player Linus_501512 is 354dbb22-cbfa-40b8-a1bf-91d4395b270e
+[08:30:16] [Server thread/INFO]: Linus_501512[/192.168.0.4:50880] logged in with entity id 390471 at (-750.0757387108199, 70.0, 651.4509578644145)
+[08:30:16] [Server thread/INFO]: Linus_501512 joined the game
+[08:30:43] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:30:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:31:12] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:31:23] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:31:42] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:32:24] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:32:42] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:34:01] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:34:15] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:34:26] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:35:00] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:35:11] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:35:24] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:35:39] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:36:06] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:36:20] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:37:00] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:38:02] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:38:26] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:39:11] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:43:02] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[08:43:13] [Server thread/INFO]: Linus_501512 lost connection: Disconnected
+[08:43:13] [Server thread/INFO]: Linus_501512 left the game
+[08:48:00] [Minecraft Info/23]    : Application stop requested
+[08:48:00] [Server thread/INFO]: Stopping the server
+[08:48:00] [Server thread/INFO]: Stopping server
+[08:48:00] [Server thread/INFO]: Saving players
+[08:48:00] [Server thread/INFO]: Saving worlds
+[08:48:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[08:48:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[08:48:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[09:57:00] [System Info/33]       : Checking for AMP updates...
+[09:57:00] [System Info/35]       : AMP is up to date.
+[13:42:29] [System Activity/30]   : Authentication attempt for user sh170 from 127.0.0.1
+[13:42:29] [System Activity/3]    : Authentication success
+[13:42:29] [UpdateHandler:sh170 Info/13] : Checking for AMP updates...
+[13:42:30] [System:sh170 Info/13] : AMP is up to date.
+[13:43:38] [API:sh170 Activity/30] : Changing setting MinecraftModule.Minecraft.ResourcePackURL to https://github.com/Rolig4n/aquele_pacote_de_recurso/blob/1f887e59b7aafee8cf6271a10ea5881a0416ec8d/Aquele+2.0+-+From+The+Fog+Skin+Pack+Creator.zip
+[13:44:33] [Core:sh170 Activity/16] : Stopping the application.
+[13:44:38] [System:sh170 Activity/30] : Starting the application.
+[13:44:38] [Minecraft:sh170 Info/30] : Java located at /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
+[13:44:38] [Minecraft:sh170 Info/30] : Using 'Fabric' compatibility mode.
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[13:44:39] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+[13:44:39] [main/INFO]: Mappings not present!
+[13:44:39] [main/INFO]: Loading 43 mods:
+	- fabric-api 0.166.0+26.3
+	   |-- fabric-advancement-api-v1 1.0.1+38c7a2d55d
+	   |-- fabric-api-base 2.0.6+fcdff87f5d
+	   |-- fabric-api-lookup-api-v1 2.0.24+3434d6d95d
+	   |-- fabric-biome-api-v1 20.2.0+423307765d
+	   |-- fabric-block-api-v1 3.1.0+0ae6f9115d
+	   |-- fabric-block-getter-api-v2 2.0.9+3434d6d95d
+	   |-- fabric-command-api-v2 3.1.2+fcdff87f5d
+	   |-- fabric-content-registries-v0 15.0.7+74ed1ea55d
+	   |-- fabric-convention-tags-v2 4.10.5+187b64905d
+	   |-- fabric-crash-report-info-v1 1.0.7+fcdff87f5d
+	   |-- fabric-creative-tab-api-v1 5.0.22+fcdff87f5d
+	   |-- fabric-data-attachment-api-v1 2.2.34+99fb1a765d
+	   |-- fabric-data-generation-api-v1 27.4.3+187b64905d
+	   |-- fabric-debug-api-v1 1.0.5+5af7744b5d
+	   |-- fabric-dimensions-v1 5.1.20+5af7744b5d
+	   |-- fabric-entity-events-v1 6.0.4+3434d6d95d
+	   |-- fabric-events-interaction-v0 5.3.10+b9b88df45d
+	   |-- fabric-game-rule-api-v1 4.0.10+3434d6d95d
+	   |-- fabric-item-api-v1 14.8.1+8f511c9f5d
+	   |-- fabric-lifecycle-events-v1 4.1.9+ffef5f675d
+	   |-- fabric-loot-api-v3 4.0.9+4068fd645d
+	   |-- fabric-menu-api-v1 2.0.31+ed66f0a35d
+	   |-- fabric-message-api-v1 7.1.0+3e5b46335d
+	   |-- fabric-networking-api-v1 6.4.1+c58129785d
+	   |-- fabric-object-builder-api-v1 24.1.13+e2f63d3e5d
+	   |-- fabric-particles-v1 5.0.28+3434d6d95d
+	   |-- fabric-permission-api-v1 1.0.8+fcdff87f5d
+	   |-- fabric-recipe-api-v1 10.0.12+b9b88df45d
+	   |-- fabric-registry-sync-v0 8.0.5+1ca9f6365d
+	   |-- fabric-rendering-fluids-v1 6.0.6+3434d6d95d
+	   |-- fabric-resource-conditions-api-v1 6.2.1+fd3b1d565d
+	   |-- fabric-resource-loader-v0 3.3.27+4fc5413f5d
+	   |-- fabric-resource-loader-v1 3.1.0+5af7744b5d
+	   |-- fabric-serialization-api-v1 2.0.7+74ed1ea55d
+	   |-- fabric-tag-api-v1 2.1.11+fcdff87f5d
+	   |-- fabric-transfer-api-v1 8.0.27+c8357e785d
+	   \-- fabric-transitive-access-wideners-v1 8.1.17+e2f63d3e5d
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 25
+	- lithium 0.26.3+mc26.3
+	- minecraft 26.3
+[13:44:39] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[13:44:39] [main/INFO]: Loaded configuration file for Lithium: 170 options available, 0 override(s) found.
+[13:44:41] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[13:44:50] [main/WARN]: You specified a resource pack without providing a sha1 hash. Pack will be updated on the client only if you change the name of the pack.
+[13:44:50] [main/WARN]: resource-pack-id missing, using default of 7f9eac08-2d0e-31f9-b940-87c43e7e1b40
+[13:44:50] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[13:44:50] [main/WARN]: Missing data pack file/aquele - From The Fog Skin Pack Creator.zip
+[13:44:50] [main/INFO]: Found new data pack file/Aquele 2.0 - From The Fog Skin Pack Creator.zip, loading it automatically
+[13:44:54] [Worker-Main-2/INFO]: Loaded 1909 advancements
+[13:44:54] [Worker-Main-1/WARN]: Invalid path in datapack: lunareclipse.watching:function/THIS IS NOT A BUG IT IS INTENTIONAL - $FTF_DATAPACK.mcfunction, ignoring
+[13:44:55] [main/ERROR]: Failed to load function sleep:app/tick_sprint_stop
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 116: ...hes 1 run <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323)
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791)
+	at knot//net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$1(SimpleReloadInstance.java:51)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1753)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1745)
+	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 116: ...hes 1 run <--[HERE]
+	at knot//net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:81)
+	at knot//net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:85)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	... 8 more
+[13:44:55] [main/INFO]: Applied 0 biome modifications to 0 of 67 new biomes in 2.446 ms
+[13:44:55] [Server thread/INFO]: Starting minecraft server version 26.3
+[13:44:55] [Server thread/INFO]: Loading properties
+[13:44:55] [Server thread/INFO]: Default game type: SURVIVAL
+[13:44:55] [Server thread/INFO]: Generating keypair
+[13:44:55] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[13:44:55] [Server thread/INFO]: Preparing level "world"
+[13:44:56] [Server thread/INFO]: Loading 0 persistent chunks...
+[13:44:56] [Server thread/INFO]: Time elapsed: 12 ms
+[13:44:56] [Server thread/INFO]: Done (0.546s)! For help, type "help"
+[13:44:56] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[13:44:56] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[13:44:56] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[13:45:00] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[13:45:00] [Server thread/INFO]: spark tps<--[HERE]
+[13:45:53] [Core:sh170 Activity/36] : Deleting Backup Scheduled Backup
+[13:46:02] [Core:sh170 Activity/13] : Deleting Backup Scheduled Backup
+[13:46:04] [Core:sh170 Activity/30] : Deleting Backup Scheduled Backup
+[13:46:07] [Core:sh170 Activity/36] : Deleting Backup Scheduled Backup
+[13:46:09] [Core:sh170 Activity/30] : Deleting Backup Scheduled Backup
+[13:46:11] [Core:sh170 Activity/36] : Deleting Backup Scheduled Backup
+[13:46:14] [Core:sh170 Activity/36] : Deleting Backup Scheduled Backup
+[13:46:16] [Core:sh170 Activity/30] : Deleting Backup Scheduled Backup
+[13:46:19] [Core:sh170 Activity/29] : Deleting Backup Scheduled Backup
+[13:46:21] [Core:sh170 Activity/30] : Deleting Backup Scheduled Backup
+[13:46:24] [Core:sh170 Activity/29] : Deleting Backup Scheduled Backup
+[13:46:27] [Core:sh170 Activity/30] : Deleting Backup Scheduled Backup
+[13:46:29] [Core:sh170 Activity/29] : Deleting Backup Scheduled Backup
+[13:46:32] [Core:sh170 Activity/13] : Deleting Backup Scheduled Backup
+[13:46:35] [Core:sh170 Activity/29] : Deleting Backup Scheduled Backup
+[13:46:40] [Core:sh170 Activity/29] : Deleting Backup Scheduled Backup
+[13:49:00] [Minecraft Info/37]    : Application stop requested
+[13:49:00] [Server thread/INFO]: Stopping the server
+[13:49:00] [Server thread/INFO]: Stopping server
+[13:49:00] [Server thread/INFO]: Saving players
+[13:49:00] [Server thread/INFO]: Saving worlds
+[13:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[13:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[13:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[13:49:07] [Core:sh170 Activity/10] : Editing interval trigger 'Enable to back up the server every day.'
+[13:51:59] [Core:sh170 Activity/10] : Stopping the application.
+[13:53:14] [API:sh170 Activity/37] : Changing setting MinecraftModule.Minecraft.ResourcePackSHA1 to 182028897e7e224876c7bf0b869a813046106bb1
+[13:53:40] [API:sh170 Activity/29] : Changing setting MinecraftModule.Minecraft.ResourcePackURL to https://mcpacks.dev/pack/cfba6be3-8b07-441e-9e0e-ece31158e519/download
+[13:55:00] [System:sh170 Activity/30] : Starting the application.
+[13:55:00] [Minecraft:sh170 Info/30] : Java located at /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
+[13:55:00] [Minecraft:sh170 Info/30] : Using 'Fabric' compatibility mode.
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[13:55:01] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+[13:55:01] [main/INFO]: Mappings not present!
+[13:55:02] [main/INFO]: Loading 43 mods:
+	- fabric-api 0.166.0+26.3
+	   |-- fabric-advancement-api-v1 1.0.1+38c7a2d55d
+	   |-- fabric-api-base 2.0.6+fcdff87f5d
+	   |-- fabric-api-lookup-api-v1 2.0.24+3434d6d95d
+	   |-- fabric-biome-api-v1 20.2.0+423307765d
+	   |-- fabric-block-api-v1 3.1.0+0ae6f9115d
+	   |-- fabric-block-getter-api-v2 2.0.9+3434d6d95d
+	   |-- fabric-command-api-v2 3.1.2+fcdff87f5d
+	   |-- fabric-content-registries-v0 15.0.7+74ed1ea55d
+	   |-- fabric-convention-tags-v2 4.10.5+187b64905d
+	   |-- fabric-crash-report-info-v1 1.0.7+fcdff87f5d
+	   |-- fabric-creative-tab-api-v1 5.0.22+fcdff87f5d
+	   |-- fabric-data-attachment-api-v1 2.2.34+99fb1a765d
+	   |-- fabric-data-generation-api-v1 27.4.3+187b64905d
+	   |-- fabric-debug-api-v1 1.0.5+5af7744b5d
+	   |-- fabric-dimensions-v1 5.1.20+5af7744b5d
+	   |-- fabric-entity-events-v1 6.0.4+3434d6d95d
+	   |-- fabric-events-interaction-v0 5.3.10+b9b88df45d
+	   |-- fabric-game-rule-api-v1 4.0.10+3434d6d95d
+	   |-- fabric-item-api-v1 14.8.1+8f511c9f5d
+	   |-- fabric-lifecycle-events-v1 4.1.9+ffef5f675d
+	   |-- fabric-loot-api-v3 4.0.9+4068fd645d
+	   |-- fabric-menu-api-v1 2.0.31+ed66f0a35d
+	   |-- fabric-message-api-v1 7.1.0+3e5b46335d
+	   |-- fabric-networking-api-v1 6.4.1+c58129785d
+	   |-- fabric-object-builder-api-v1 24.1.13+e2f63d3e5d
+	   |-- fabric-particles-v1 5.0.28+3434d6d95d
+	   |-- fabric-permission-api-v1 1.0.8+fcdff87f5d
+	   |-- fabric-recipe-api-v1 10.0.12+b9b88df45d
+	   |-- fabric-registry-sync-v0 8.0.5+1ca9f6365d
+	   |-- fabric-rendering-fluids-v1 6.0.6+3434d6d95d
+	   |-- fabric-resource-conditions-api-v1 6.2.1+fd3b1d565d
+	   |-- fabric-resource-loader-v0 3.3.27+4fc5413f5d
+	   |-- fabric-resource-loader-v1 3.1.0+5af7744b5d
+	   |-- fabric-serialization-api-v1 2.0.7+74ed1ea55d
+	   |-- fabric-tag-api-v1 2.1.11+fcdff87f5d
+	   |-- fabric-transfer-api-v1 8.0.27+c8357e785d
+	   \-- fabric-transitive-access-wideners-v1 8.1.17+e2f63d3e5d
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 25
+	- lithium 0.26.3+mc26.3
+	- minecraft 26.3
+[13:55:02] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[13:55:02] [main/INFO]: Loaded configuration file for Lithium: 170 options available, 0 override(s) found.
+[13:55:03] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[13:55:13] [main/WARN]: resource-pack-id missing, using default of 070e97f4-4a8c-3ba4-bdc7-e37afc73c5d6
+[13:55:13] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[13:55:17] [Worker-Main-1/INFO]: Loaded 1909 advancements
+[13:55:17] [Worker-Main-2/WARN]: Invalid path in datapack: lunareclipse.watching:function/THIS IS NOT A BUG IT IS INTENTIONAL - $FTF_DATAPACK.mcfunction, ignoring
+[13:55:17] [main/ERROR]: Failed to load function sleep:app/tick_sprint_stop
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 116: ...hes 1 run <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323)
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791)
+	at knot//net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$1(SimpleReloadInstance.java:51)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1753)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1745)
+	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 116: ...hes 1 run <--[HERE]
+	at knot//net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:81)
+	at knot//net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:85)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	... 8 more
+[13:55:18] [main/INFO]: Applied 0 biome modifications to 0 of 67 new biomes in 1.939 ms
+[13:55:18] [Server thread/INFO]: Starting minecraft server version 26.3
+[13:55:18] [Server thread/INFO]: Loading properties
+[13:55:18] [Server thread/INFO]: Default game type: SURVIVAL
+[13:55:18] [Server thread/INFO]: Generating keypair
+[13:55:18] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[13:55:18] [Server thread/INFO]: Preparing level "world"
+[13:55:19] [Server thread/INFO]: Loading 0 persistent chunks...
+[13:55:19] [Server thread/INFO]: Time elapsed: 15 ms
+[13:55:19] [Server thread/INFO]: Done (0.674s)! For help, type "help"
+[13:55:19] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[13:55:19] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[13:55:19] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[13:56:00] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[13:56:00] [Server thread/INFO]: spark tps<--[HERE]
+[13:56:47] [User Authenticator #1/INFO]: UUID of player Rolig4n is b0fc5630-a939-435d-8f5d-4f0390620fce
+[13:57:03] [Server thread/INFO]: Rolig4n[/192.168.0.7:53379] logged in with entity id 54 at (-804.8080587228551, 96.0, 507.8971708493128)
+[13:57:03] [Server thread/INFO]: Rolig4n joined the game
+[13:59:32] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:00:52] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:04:05] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:04:29] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:04:51] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:05:35] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:07:11] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:07:30] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:08:09] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:08:19] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:09:04] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:09:25] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:09:56] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:10:14] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:10:57] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:12:18] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:14:43] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:15:56] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:16:24] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:17:50] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:18:13] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:19:52] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:20:04] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:20:19] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:20:38] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:21:45] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:22:55] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:27:26] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:27:56] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:32:40] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:33:31] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:33:54] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:35:19] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:35:34] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:36:44] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:37:08] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:38:14] [Server thread/INFO]: Rolig4n was slain by Zombified Piglin
+[14:40:13] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:40:53] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:41:13] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:42:32] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:42:57] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:45:45] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:46:59] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:49:54] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:51:31] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:51:43] [Server thread/INFO]: Rolig4n was slain by Hoglin
+[14:52:54] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:53:29] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:53:40] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:54:12] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:54:41] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:55:53] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:56:40] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[14:56:44] [Server thread/INFO]: Rolig4n was slain by Hoglin
+[14:57:34] [Server thread/INFO]: Rolig4n lost connection: Disconnected
+[14:57:34] [Server thread/INFO]: Rolig4n left the game
+[15:02:00] [Minecraft Info/38]    : Application stop requested
+[15:02:00] [Server thread/INFO]: Stopping the server
+[15:02:00] [Server thread/INFO]: Stopping server
+[15:02:00] [Server thread/INFO]: Saving players
+[15:02:00] [Server thread/INFO]: Saving worlds
+[15:02:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[15:02:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[15:02:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[15:57:00] [UpdateHandler Info/35] : Checking for AMP updates...
+[15:57:00] [System Info/38]       : AMP is up to date.
+[20:47:45] [Minecraft:sh170 Info/16] : Server woken from sleep by Login from 192.168.0.4
+[20:47:45] [Minecraft:sh170 Info/16] : Java located at /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
+[20:47:45] [Minecraft:sh170 Info/16] : Using 'Fabric' compatibility mode.
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[20:47:46] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+[20:47:46] [main/INFO]: Mappings not present!
+[20:47:46] [main/INFO]: Loading 43 mods:
+	- fabric-api 0.166.0+26.3
+	   |-- fabric-advancement-api-v1 1.0.1+38c7a2d55d
+	   |-- fabric-api-base 2.0.6+fcdff87f5d
+	   |-- fabric-api-lookup-api-v1 2.0.24+3434d6d95d
+	   |-- fabric-biome-api-v1 20.2.0+423307765d
+	   |-- fabric-block-api-v1 3.1.0+0ae6f9115d
+	   |-- fabric-block-getter-api-v2 2.0.9+3434d6d95d
+	   |-- fabric-command-api-v2 3.1.2+fcdff87f5d
+	   |-- fabric-content-registries-v0 15.0.7+74ed1ea55d
+	   |-- fabric-convention-tags-v2 4.10.5+187b64905d
+	   |-- fabric-crash-report-info-v1 1.0.7+fcdff87f5d
+	   |-- fabric-creative-tab-api-v1 5.0.22+fcdff87f5d
+	   |-- fabric-data-attachment-api-v1 2.2.34+99fb1a765d
+	   |-- fabric-data-generation-api-v1 27.4.3+187b64905d
+	   |-- fabric-debug-api-v1 1.0.5+5af7744b5d
+	   |-- fabric-dimensions-v1 5.1.20+5af7744b5d
+	   |-- fabric-entity-events-v1 6.0.4+3434d6d95d
+	   |-- fabric-events-interaction-v0 5.3.10+b9b88df45d
+	   |-- fabric-game-rule-api-v1 4.0.10+3434d6d95d
+	   |-- fabric-item-api-v1 14.8.1+8f511c9f5d
+	   |-- fabric-lifecycle-events-v1 4.1.9+ffef5f675d
+	   |-- fabric-loot-api-v3 4.0.9+4068fd645d
+	   |-- fabric-menu-api-v1 2.0.31+ed66f0a35d
+	   |-- fabric-message-api-v1 7.1.0+3e5b46335d
+	   |-- fabric-networking-api-v1 6.4.1+c58129785d
+	   |-- fabric-object-builder-api-v1 24.1.13+e2f63d3e5d
+	   |-- fabric-particles-v1 5.0.28+3434d6d95d
+	   |-- fabric-permission-api-v1 1.0.8+fcdff87f5d
+	   |-- fabric-recipe-api-v1 10.0.12+b9b88df45d
+	   |-- fabric-registry-sync-v0 8.0.5+1ca9f6365d
+	   |-- fabric-rendering-fluids-v1 6.0.6+3434d6d95d
+	   |-- fabric-resource-conditions-api-v1 6.2.1+fd3b1d565d
+	   |-- fabric-resource-loader-v0 3.3.27+4fc5413f5d
+	   |-- fabric-resource-loader-v1 3.1.0+5af7744b5d
+	   |-- fabric-serialization-api-v1 2.0.7+74ed1ea55d
+	   |-- fabric-tag-api-v1 2.1.11+fcdff87f5d
+	   |-- fabric-transfer-api-v1 8.0.27+c8357e785d
+	   \-- fabric-transitive-access-wideners-v1 8.1.17+e2f63d3e5d
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 25
+	- lithium 0.26.3+mc26.3
+	- minecraft 26.3
+[20:47:46] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[20:47:46] [main/INFO]: Loaded configuration file for Lithium: 170 options available, 0 override(s) found.
+[20:47:48] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[20:47:58] [main/WARN]: resource-pack-id missing, using default of 070e97f4-4a8c-3ba4-bdc7-e37afc73c5d6
+[20:47:58] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[20:48:02] [Worker-Main-1/INFO]: Loaded 1909 advancements
+[20:48:02] [Worker-Main-2/WARN]: Invalid path in datapack: lunareclipse.watching:function/THIS IS NOT A BUG IT IS INTENTIONAL - $FTF_DATAPACK.mcfunction, ignoring
+[20:48:03] [main/ERROR]: Failed to load function sleep:app/tick_sprint_stop
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 116: ...hes 1 run <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323)
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791)
+	at knot//net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$1(SimpleReloadInstance.java:51)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1753)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1745)
+	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 116: ...hes 1 run <--[HERE]
+	at knot//net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:81)
+	at knot//net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:85)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	... 8 more
+[20:48:03] [main/INFO]: Applied 0 biome modifications to 0 of 67 new biomes in 2.156 ms
+[20:48:03] [Server thread/INFO]: Starting minecraft server version 26.3
+[20:48:03] [Server thread/INFO]: Loading properties
+[20:48:03] [Server thread/INFO]: Default game type: SURVIVAL
+[20:48:03] [Server thread/INFO]: Generating keypair
+[20:48:03] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[20:48:03] [Server thread/INFO]: Preparing level "world"
+[20:48:04] [Server thread/INFO]: Loading 0 persistent chunks...
+[20:48:04] [Server thread/INFO]: Time elapsed: 13 ms
+[20:48:04] [Server thread/INFO]: Done (0.544s)! For help, type "help"
+[20:48:04] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[20:48:04] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[20:48:04] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[20:48:07] [User Authenticator #1/INFO]: UUID of player Linus_501512 is 354dbb22-cbfa-40b8-a1bf-91d4395b270e
+[20:48:25] [Server thread/INFO]: Linus_501512[/192.168.0.4:54878] logged in with entity id 60 at (-719.2052298568519, 71.0, 646.7669402876697)
+[20:48:25] [Server thread/INFO]: Linus_501512 joined the game
+[20:48:36] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:48:51] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:49:00] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[20:49:00] [Server thread/INFO]: spark tps<--[HERE]
+[20:49:08] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:49:36] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:50:08] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:50:20] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:50:32] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:50:51] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:51:02] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:52:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:52:29] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:52:40] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:57:08] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:57:19] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:57:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:57:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:58:06] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:58:17] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:58:47] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:58:59] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:59:24] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:59:44] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[20:59:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:00:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:00:54] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:01:13] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:01:29] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:02:15] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:02:29] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:02:40] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:03:49] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:04:17] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:07:24] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:07:46] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:07:59] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:12:26] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:13:08] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:13:20] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:13:30] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:13:43] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:13:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:14:42] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:14:54] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:15:31] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:15:57] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:16:21] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:16:31] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:16:42] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:16:53] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:17:05] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:33:16] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:34:04] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:34:07] [Server thread/INFO]: Linus_501512 tried to swim in lava
+[21:34:24] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:34:45] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:34:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[21:35:05] [Server thread/INFO]: Linus_501512 lost connection: Disconnected
+[21:35:05] [Server thread/INFO]: Linus_501512 left the game
+[21:40:00] [Minecraft Info/24]    : Application stop requested
+[21:40:00] [Server thread/INFO]: Stopping the server
+[21:40:00] [Server thread/INFO]: Stopping server
+[21:40:00] [Server thread/INFO]: Saving players
+[21:40:00] [Server thread/INFO]: Saving worlds
+[21:40:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[21:40:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[21:40:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[21:57:00] [UpdateHandler Info/24] : Checking for AMP updates...
+[21:57:00] [System Info/43]       : AMP is up to date.
+[22:41:02] [System Activity/40]   : Authentication attempt for user sh170 from 127.0.0.1
+[22:41:02] [System Activity/40]   : Authentication success
+[22:41:03] [UpdateHandler:sh170 Info/12] : Checking for AMP updates...
+[22:41:03] [System:sh170 Info/12] : AMP is up to date.
+[22:41:06] [Core:sh170 Activity/12] : Stopping the application.
+[22:41:06] [System:sh170 Warning/40] : Slow response: MinecraftModule.RefreshVersionListsIfStale took 2816ms to complete.
+[22:41:07] [System:sh170 Activity/14] : Starting the application.
+[22:41:07] [Minecraft:sh170 Info/14] : Java located at /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
+[22:41:07] [Minecraft:sh170 Info/14] : Using 'Fabric' compatibility mode.
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[22:41:08] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+[22:41:08] [main/INFO]: Mappings not present!
+[22:41:08] [main/INFO]: Loading 43 mods:
+	- fabric-api 0.166.0+26.3
+	   |-- fabric-advancement-api-v1 1.0.1+38c7a2d55d
+	   |-- fabric-api-base 2.0.6+fcdff87f5d
+	   |-- fabric-api-lookup-api-v1 2.0.24+3434d6d95d
+	   |-- fabric-biome-api-v1 20.2.0+423307765d
+	   |-- fabric-block-api-v1 3.1.0+0ae6f9115d
+	   |-- fabric-block-getter-api-v2 2.0.9+3434d6d95d
+	   |-- fabric-command-api-v2 3.1.2+fcdff87f5d
+	   |-- fabric-content-registries-v0 15.0.7+74ed1ea55d
+	   |-- fabric-convention-tags-v2 4.10.5+187b64905d
+	   |-- fabric-crash-report-info-v1 1.0.7+fcdff87f5d
+	   |-- fabric-creative-tab-api-v1 5.0.22+fcdff87f5d
+	   |-- fabric-data-attachment-api-v1 2.2.34+99fb1a765d
+	   |-- fabric-data-generation-api-v1 27.4.3+187b64905d
+	   |-- fabric-debug-api-v1 1.0.5+5af7744b5d
+	   |-- fabric-dimensions-v1 5.1.20+5af7744b5d
+	   |-- fabric-entity-events-v1 6.0.4+3434d6d95d
+	   |-- fabric-events-interaction-v0 5.3.10+b9b88df45d
+	   |-- fabric-game-rule-api-v1 4.0.10+3434d6d95d
+	   |-- fabric-item-api-v1 14.8.1+8f511c9f5d
+	   |-- fabric-lifecycle-events-v1 4.1.9+ffef5f675d
+	   |-- fabric-loot-api-v3 4.0.9+4068fd645d
+	   |-- fabric-menu-api-v1 2.0.31+ed66f0a35d
+	   |-- fabric-message-api-v1 7.1.0+3e5b46335d
+	   |-- fabric-networking-api-v1 6.4.1+c58129785d
+	   |-- fabric-object-builder-api-v1 24.1.13+e2f63d3e5d
+	   |-- fabric-particles-v1 5.0.28+3434d6d95d
+	   |-- fabric-permission-api-v1 1.0.8+fcdff87f5d
+	   |-- fabric-recipe-api-v1 10.0.12+b9b88df45d
+	   |-- fabric-registry-sync-v0 8.0.5+1ca9f6365d
+	   |-- fabric-rendering-fluids-v1 6.0.6+3434d6d95d
+	   |-- fabric-resource-conditions-api-v1 6.2.1+fd3b1d565d
+	   |-- fabric-resource-loader-v0 3.3.27+4fc5413f5d
+	   |-- fabric-resource-loader-v1 3.1.0+5af7744b5d
+	   |-- fabric-serialization-api-v1 2.0.7+74ed1ea55d
+	   |-- fabric-tag-api-v1 2.1.11+fcdff87f5d
+	   |-- fabric-transfer-api-v1 8.0.27+c8357e785d
+	   \-- fabric-transitive-access-wideners-v1 8.1.17+e2f63d3e5d
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 25
+	- lithium 0.26.3+mc26.3
+	- minecraft 26.3
+[22:41:09] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[22:41:09] [main/INFO]: Loaded configuration file for Lithium: 170 options available, 0 override(s) found.
+[22:41:10] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[22:41:20] [main/WARN]: resource-pack-id missing, using default of 070e97f4-4a8c-3ba4-bdc7-e37afc73c5d6
+[22:41:20] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[22:41:23] [Worker-Main-2/INFO]: Loaded 1909 advancements
+[22:41:23] [Worker-Main-3/WARN]: Invalid path in datapack: lunareclipse.watching:function/THIS IS NOT A BUG IT IS INTENTIONAL - $FTF_DATAPACK.mcfunction, ignoring
+[22:41:24] [main/ERROR]: Failed to load function sleep:app/tick_sprint_stop
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 116: ...hes 1 run <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323)
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791)
+	at knot//net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$1(SimpleReloadInstance.java:51)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1753)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1745)
+	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 116: ...hes 1 run <--[HERE]
+	at knot//net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:81)
+	at knot//net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:85)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	... 8 more
+[22:41:25] [main/INFO]: Applied 0 biome modifications to 0 of 67 new biomes in 2.201 ms
+[22:41:25] [Server thread/INFO]: Starting minecraft server version 26.3
+[22:41:25] [Server thread/INFO]: Loading properties
+[22:41:25] [Server thread/INFO]: Default game type: SURVIVAL
+[22:41:25] [Server thread/INFO]: Generating keypair
+[22:41:25] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[22:41:25] [Server thread/INFO]: Preparing level "world"
+[22:41:25] [Server thread/INFO]: Loading 0 persistent chunks...
+[22:41:25] [Server thread/INFO]: Time elapsed: 12 ms
+[22:41:25] [Server thread/INFO]: Done (0.473s)! For help, type "help"
+[22:41:25] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[22:41:25] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[22:41:25] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[22:42:00] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[22:42:00] [Server thread/INFO]: spark tps<--[HERE]
+[22:43:08] [User Authenticator #1/INFO]: UUID of player Rolig4n is b0fc5630-a939-435d-8f5d-4f0390620fce
+[22:43:11] [Server thread/INFO]: Rolig4n[/192.168.0.11:61078] logged in with entity id 79 at (-805.3272350776787, 96.0, 505.1088092632971)
+[22:43:11] [Server thread/INFO]: Rolig4n joined the game
+[22:44:01] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:44:12] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:44:32] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:45:42] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:45:54] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:46:26] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:46:46] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:47:57] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:48:20] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:48:56] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:50:00] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:50:18] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:50:47] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:51:35] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:51:49] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:52:06] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:52:38] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:53:12] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:53:53] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:54:22] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:54:33] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:54:47] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:55:19] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:55:36] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:56:03] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:56:36] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:56:55] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:57:21] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:57:32] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:58:04] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:58:20] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:58:38] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:58:48] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:59:05] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:59:18] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:59:29] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:59:45] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[22:59:59] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:00:10] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:01:01] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:01:21] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:01:55] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:02:11] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:02:37] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:03:29] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:03:45] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:03:57] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:04:14] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:04:30] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:04:47] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:05:01] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:05:13] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:05:32] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:05:53] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:06:03] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:06:18] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:06:40] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:06:52] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:07:03] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:07:15] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:08:16] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:08:34] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:09:06] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:09:18] [Server thread/INFO]: Rolig4n has made the advancement [Hidden in the Depths]
+[23:09:23] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:09:33] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:09:45] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:09:49] [Server thread/INFO]: Rolig4n was slain by Hoglin
+[23:10:59] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:11:14] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:11:48] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:12:00] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:12:20] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:12:31] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:12:45] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:13:28] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:13:39] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:13:50] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:14:05] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:14:24] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:14:34] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:14:56] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:15:31] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:15:54] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:16:20] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:16:36] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:16:52] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:17:04] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:17:21] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:17:37] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:17:52] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:18:05] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:18:12] [User Authenticator #2/INFO]: UUID of player Linus_501512 is 354dbb22-cbfa-40b8-a1bf-91d4395b270e
+[23:18:16] [Server thread/INFO]: Linus_501512[/192.168.0.4:42066] logged in with entity id 41515 at (-790.937041624439, 77.9375, 525.0242181644805)
+[23:18:16] [Server thread/INFO]: Linus_501512 joined the game
+[23:18:23] [Core:sh170 Chat/46]   : Rolig4n: Hello
+[23:18:28] [Core:sh170 Chat/26]   : Linus_501512: olá
+[23:18:36] [Core:sh170 Chat/26]   : Linus_501512: vc é o hiago?
+[23:18:38] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:18:51] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:19:04] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:19:24] [Core:sh170 Chat/26]   : Rolig4n: vc é a livia?
+[23:19:28] [Core:sh170 Chat/48]   : Linus_501512: sim
+[23:19:32] [Core:sh170 Chat/48]   : Rolig4n: sim tbm kkkkkkk
+[23:19:37] [Core:sh170 Chat/46]   : Rolig4n: bem vinda, aproveite
+[23:19:40] [Core:sh170 Chat/40]   : Rolig4n: e nao se assuste
+[23:19:46] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:19:48] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:19:53] [Core:sh170 Chat/12]   : Linus_501512: já me assustei
+[23:19:59] [Core:sh170 Chat/46]   : Linus_501512: eu tava jogando mais cedo
+[23:20:03] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:20:11] [Core:sh170 Chat/12]   : Linus_501512: e o herobrine apareceu pelo menos 3 vezes
+[23:20:13] [Core:sh170 Chat/12]   : Linus_501512: q vi
+[23:20:20] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:20:26] [Core:sh170 Chat/40]   : Linus_501512: vc tá usando o mod from the fog?
+[23:20:29] [Core:sh170 Chat/12]   : Rolig4n: kkkkkkkk ele é desse jeito, no nether ele aparece mais perto
+[23:20:33] [Core:sh170 Chat/12]   : Rolig4n: esse mesmo
+[23:20:38] [Core:sh170 Chat/46]   : Linus_501512: ele apareceu do meu lado
+[23:20:41] [Core:sh170 Chat/46]   : Linus_501512: na caverna
+[23:20:44] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:20:52] [Core:sh170 Chat/40]   : Linus_501512: nesse mod ele n ataca, né?
+[23:20:57] [Core:sh170 Chat/12]   : Linus_501512: só fica espreitando
+[23:20:59] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:21:00] [Core:sh170 Chat/46]   : Rolig4n: isso mesmo
+[23:21:11] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:21:15] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:21:20] [Core:sh170 Chat/46]   : Linus_501512: ent é de boa
+[23:21:26] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:21:38] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:21:38] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:21:53] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:22:01] [Core:sh170 Chat/12]   : Rolig4n: liv, vc é oq do zé?
+[23:22:10] [Core:sh170 Chat/48]   : Linus_501512: faço faculdade com ele
+[23:22:11] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:22:25] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:22:39] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:22:50] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:23:03] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:23:10] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:23:18] [Core:sh170 Chat/40]   : Linus_501512: ele disse que entraria depois do jogo
+[23:23:30] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:23:31] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:23:46] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:24:06] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:24:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:24:22] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:24:24] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:24:32] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:24:38] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:24:50] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:24:53] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:25:35] [Core:sh170 Chat/48]   : Linus_501512: e vc conhece ele de onde?
+[23:25:55] [Core:sh170 Chat/40]   : Rolig4n: da net, ele é amigo de um amigo meu q morou em aparecida quando mais novo
+[23:26:05] [Core:sh170 Chat/48]   : Linus_501512: entendi
+[23:26:11] [Core:sh170 Chat/48]   : Linus_501512: vc é de onde?
+[23:26:12] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:26:20] [Core:sh170 Chat/40]   : Rolig4n: de indiaporã, saudoso interior
+[23:26:25] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:26:25] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:26:34] [User Authenticator #3/INFO]: UUID of player Penny_TheServant is a679b084-992b-4dc7-a30f-df02ae0dc34e
+[23:26:35] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:26:43] [Server thread/INFO]: Penny_TheServant[/192.168.0.4:57834] logged in with entity id 62462 at (-788.7226903688111, 73.0, 620.5214601532671)
+[23:26:43] [Server thread/INFO]: Penny_TheServant joined the game
+[23:26:47] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:26:50] [Core:sh170 Chat/26]   : Linus_501512: isso é sp?
+[23:26:52] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:26:55] [Core:sh170 Chat/40]   : Rolig4n: sim
+[23:26:58] [Core:sh170 Chat/40]   : Penny_TheServant: quem é Linus
+[23:27:00] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:27:02] [Core:sh170 Chat/40]   : Linus_501512: eu
+[23:27:02] [Core:sh170 Chat/26]   : Rolig4n: Liv
+[23:27:05] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:27:13] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:27:19] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:27:57] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:28:00] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:28:08] [Core:sh170 Chat/12]   : Linus_501512: e qm é penny?
+[23:28:14] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:28:16] [Core:sh170 Chat/48]   : Penny_TheServant: Ally
+[23:28:21] [Core:sh170 Chat/48]   : Linus_501512: pqp q mod maldito
+[23:28:22] [Core:sh170 Chat/26]   : Penny_TheServant: entrem discord tamo on
+[23:28:27] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:28:33] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:28:34] [Core:sh170 Chat/26]   : Linus_501512: eu estou numa ancient city e o herobrine acabou de aparecer
+[23:28:36] [Core:sh170 Chat/26]   : Linus_501512: ok
+[23:28:40] [Core:sh170 Chat/26]   : Rolig4n: kkkkkkkkkkkkk
+[23:28:43] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:28:55] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:29:23] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:29:25] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:29:33] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:29:44] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:29:49] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:29:54] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:30:14] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:30:15] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:30:37] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:30:47] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:30:55] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:31:00] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:31:11] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:31:23] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:31:24] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:31:33] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:31:48] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:31:55] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:32:06] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:32:22] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:32:25] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:32:40] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:32:46] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:32:56] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:33:38] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:33:48] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:33:52] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:34:07] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:34:19] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:34:30] [Server thread/INFO]: Penny_TheServant has made the advancement [Voluntary Exile]
+[23:34:31] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:34:32] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:34:43] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:34:48] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:34:59] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:34:59] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:35:04] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:35:11] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:35:17] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:35:21] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:35:36] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:35:40] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:35:48] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:36:28] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:36:29] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:36:40] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:36:44] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:37:14] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:37:25] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:37:50] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:38:01] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:38:13] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:38:48] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:38:56] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:38:57] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:39:01] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:39:09] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:39:14] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:39:17] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:39:25] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:39:36] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:39:47] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:40:03] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:40:10] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:40:11] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:40:20] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:40:22] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:40:29] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[23:40:33] [Server thread/INFO]: Rolig4n lost connection: Disconnected
+[23:40:33] [Server thread/INFO]: Rolig4n left the game
+[23:40:45] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:40:58] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:41:48] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:42:09] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:42:14] [Server thread/INFO]: Linus_501512 was obliterated by a sonically-charged shriek
+[23:42:26] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:42:29] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:42:59] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:43:00] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:43:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:44:37] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:44:51] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:44:58] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:45:03] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:45:21] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:45:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:46:27] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:46:37] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:48:31] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:48:49] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:49:38] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:50:48] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:51:00] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:51:03] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:51:15] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:51:54] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:53:15] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:53:25] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:54:33] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:54:43] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:55:28] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:55:43] [Server thread/INFO]: Linus_501512 has made the advancement [Cover Me with Diamonds]
+[23:55:49] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:56:31] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:56:42] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:57:02] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:57:25] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:57:42] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:58:02] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:58:26] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:58:34] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:58:37] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:58:59] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below
+[23:59:15] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[23:59:50] [Server thread/INFO]: Player Linus_501512 standing on air - force-sending blocks below

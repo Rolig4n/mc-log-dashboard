@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MC Log Dashboard</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">▣</span>
+    <div class="brand-text">
+      <h1>MC Log Dashboard</h1>
+      <p id="logsPathLabel">lendo de /app/logs</p>
+    </div>
+  </div>
+  <div class="topbar-right">
+    <div class="status-pill" id="statusPill">
+      <span class="dot" id="statusDot"></span>
+      <span id="statusText">carregando…</span>
+    </div>
+    <button class="btn btn-primary" id="refreshBtn">Atualizar logs</button>
+  </div>
+</header>
+
+<div class="warnings" id="warningsBox" hidden></div>
+
+<section class="filterbar">
+  <div class="field">
+    <label for="startDate">De</label>
+    <input type="date" id="startDate">
+  </div>
+  <div class="field">
+    <label for="endDate">Até</label>
+    <input type="date" id="endDate">
+  </div>
+
+  <div class="field dropdown-field">
+    <label>Jogadores</label>
+    <button class="dropdown-toggle" id="playersToggle">todos <span class="count" id="playersCount"></span></button>
+    <div class="dropdown-panel" id="playersPanel"></div>
+  </div>
+
+  <div class="field dropdown-field">
+    <label>Tipos de evento</label>
+    <button class="dropdown-toggle" id="typesToggle">todos <span class="count" id="typesCount"></span></button>
+    <div class="dropdown-panel" id="typesPanel"></div>
+  </div>
+
+  <div class="field-group quick-ranges">
+    <button class="chip" data-range="today">hoje</button>
+    <button class="chip" data-range="7">7 dias</button>
+    <button class="chip" data-range="30">30 dias</button>
+    <button class="chip" data-range="all">tudo</button>
+  </div>
+
+  <button class="btn btn-ghost" id="clearFiltersBtn">limpar filtros</button>
+</section>
+
+<section class="kpis" id="kpis">
+  <div class="kpi"><span class="kpi-value" id="kpiPlaytime">—</span><span class="kpi-label">horas jogadas</span></div>
+  <div class="kpi"><span class="kpi-value" id="kpiPlayers">—</span><span class="kpi-label">jogadores ativos</span></div>
+  <div class="kpi"><span class="kpi-value" id="kpiMessages">—</span><span class="kpi-label">mensagens no chat</span></div>
+  <div class="kpi"><span class="kpi-value" id="kpiAchievements">—</span><span class="kpi-label">conquistas</span></div>
+  <div class="kpi kpi-warn"><span class="kpi-value" id="kpiErrors">—</span><span class="kpi-label">avisos / erros</span></div>
+</section>
+
+<nav class="tabs" id="tabs">
+  <button class="tab active" data-tab="playtime">Tempo de jogo</button>
+  <button class="tab" data-tab="chat">Conversas</button>
+  <button class="tab" data-tab="achievements">Conquistas</button>
+  <button class="tab" data-tab="startups">Inicialização</button>
+  <button class="tab" data-tab="events">Eventos</button>
+  <button class="tab" data-tab="links">Links úteis</button>
+</nav>
+
+<main id="tabContent"></main>
+
+<template id="tpl-empty">
+  <div class="empty-state">
+    <p class="empty-title"></p>
+    <p class="empty-detail"></p>
+  </div>
+</template>
+
+<script src="/assets/app.js"></script>
+</body>
+</html>

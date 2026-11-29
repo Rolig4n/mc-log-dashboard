@@ -1,0 +1,621 @@
+﻿[00:00:00] [Core Info] : Rollover from previous log file: /home/amp/.ampdata/instances/teste-servidor01/AMP_Logs/AMPLOG_2026-11-16 00-00-00.log
+[00:00:00] [System Activity/32]   : Creating Backup: Scheduled Backup
+[00:00:00] [Server thread/INFO]: Saving the game (this may take a moment!)
+[00:00:00] [Server thread/INFO]: Saved the game
+[00:00:00] [Server thread/INFO]: Automatic saving is now disabled
+[00:00:03] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:00:07] [Server thread/INFO]: Automatic saving is now enabled
+[00:00:32] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:03:12] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:03:34] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:03:41] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:04:14] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:05:16] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:05:19] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:06:22] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:06:43] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:08:15] [Minecraft:sh170 Chat/9] : Manel_Croft: vou sair aqui amigo
+[00:08:22] [Minecraft:sh170 Chat/22] : A_MQON: vou tbm gay
+[00:08:22] [Minecraft:sh170 Chat/22] : Manel_Croft: boa noite, amanhã vou jgar mais ctz
+[00:08:23] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:08:32] [Server thread/INFO]: Manel_Croft lost connection: Disconnected
+[00:08:32] [Server thread/INFO]: Manel_Croft left the game
+[00:08:32] [Server thread/INFO]: Disconnecting client Manel_Croft
+[00:08:34] [Server thread/INFO]: A_MQON lost connection: Disconnected
+[00:08:34] [Server thread/INFO]: A_MQON left the game
+[00:08:34] [Server thread/INFO]: Disconnecting client A_MQON
+[00:13:00] [Minecraft Info/22]    : Application stop requested
+[00:13:00] [Server thread/INFO]: Stopping the server
+[00:13:00] [Server thread/INFO]: Stopping server
+[00:13:00] [Server thread/INFO]: Saving players
+[00:13:00] [Server thread/INFO]: Saving worlds
+[00:13:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[00:13:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[00:13:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[00:57:18] [Minecraft:sh170 Info/25] : Server woken from sleep by Login from 192.168.0.4
+[00:57:18] [Minecraft:sh170 Info/25] : Java located at /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
+[00:57:18] [Minecraft:sh170 Info/25] : Using 'Fabric' compatibility mode.
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[00:57:19] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+[00:57:19] [main/INFO]: Mappings not present!
+[00:57:19] [main/INFO]: Loading 45 mods:
+	- fabric-api 0.166.0+26.3
+	   |-- fabric-advancement-api-v1 1.0.1+38c7a2d55d
+	   |-- fabric-api-base 2.0.6+fcdff87f5d
+	   |-- fabric-api-lookup-api-v1 2.0.24+3434d6d95d
+	   |-- fabric-biome-api-v1 20.2.0+423307765d
+	   |-- fabric-block-api-v1 3.1.0+0ae6f9115d
+	   |-- fabric-block-getter-api-v2 2.0.9+3434d6d95d
+	   |-- fabric-command-api-v2 3.1.2+fcdff87f5d
+	   |-- fabric-content-registries-v0 15.0.7+74ed1ea55d
+	   |-- fabric-convention-tags-v2 4.10.5+187b64905d
+	   |-- fabric-crash-report-info-v1 1.0.7+fcdff87f5d
+	   |-- fabric-creative-tab-api-v1 5.0.22+fcdff87f5d
+	   |-- fabric-data-attachment-api-v1 2.2.34+99fb1a765d
+	   |-- fabric-data-generation-api-v1 27.4.3+187b64905d
+	   |-- fabric-debug-api-v1 1.0.5+5af7744b5d
+	   |-- fabric-dimensions-v1 5.1.20+5af7744b5d
+	   |-- fabric-entity-events-v1 6.0.4+3434d6d95d
+	   |-- fabric-events-interaction-v0 5.3.10+b9b88df45d
+	   |-- fabric-game-rule-api-v1 4.0.10+3434d6d95d
+	   |-- fabric-item-api-v1 14.8.1+8f511c9f5d
+	   |-- fabric-lifecycle-events-v1 4.1.9+ffef5f675d
+	   |-- fabric-loot-api-v3 4.0.9+4068fd645d
+	   |-- fabric-menu-api-v1 2.0.31+ed66f0a35d
+	   |-- fabric-message-api-v1 7.1.0+3e5b46335d
+	   |-- fabric-networking-api-v1 6.4.1+c58129785d
+	   |-- fabric-object-builder-api-v1 24.1.13+e2f63d3e5d
+	   |-- fabric-particles-v1 5.0.28+3434d6d95d
+	   |-- fabric-permission-api-v1 1.0.8+fcdff87f5d
+	   |-- fabric-recipe-api-v1 10.0.12+b9b88df45d
+	   |-- fabric-registry-sync-v0 8.0.5+1ca9f6365d
+	   |-- fabric-rendering-fluids-v1 6.0.6+3434d6d95d
+	   |-- fabric-resource-conditions-api-v1 6.2.1+fd3b1d565d
+	   |-- fabric-resource-loader-v0 3.3.27+4fc5413f5d
+	   |-- fabric-resource-loader-v1 3.1.0+5af7744b5d
+	   |-- fabric-serialization-api-v1 2.0.7+74ed1ea55d
+	   |-- fabric-tag-api-v1 2.1.11+fcdff87f5d
+	   |-- fabric-transfer-api-v1 8.0.27+c8357e785d
+	   \-- fabric-transitive-access-wideners-v1 8.1.17+e2f63d3e5d
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 25
+	- lithium 0.26.3+mc26.3
+	- minecraft 26.3
+	- voicechat 2.6.27+26.3
+	   \-- voicechat_api 2.6.27
+[00:57:19] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[00:57:19] [main/INFO]: Loaded configuration file for Lithium: 170 options available, 0 override(s) found.
+[00:57:20] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[00:57:31] [main/INFO]: Compatibility version 20
+[00:57:31] [main/INFO]: Loading plugins
+[00:57:31] [main/INFO]: Loaded 0 plugin(s)
+[00:57:31] [main/INFO]: Initializing plugins
+[00:57:31] [main/INFO]: Initialized 0 plugin(s)
+[00:57:31] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[00:57:34] [Worker-Main-3/INFO]: Loaded 1866 advancements
+[00:57:34] [main/INFO]: Applied 0 biome modifications to 0 of 67 new biomes in 2.226 ms
+[00:57:34] [Server thread/INFO]: Starting minecraft server version 26.3
+[00:57:34] [Server thread/INFO]: Loading properties
+[00:57:34] [Server thread/INFO]: Default game type: SURVIVAL
+[00:57:34] [Server thread/INFO]: Generating keypair
+[00:57:34] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[00:57:34] [Server thread/INFO]: Preparing level "world"
+[00:57:35] [Server thread/INFO]: Loading 0 persistent chunks...
+[00:57:35] [Server thread/INFO]: Time elapsed: 147 ms
+[00:57:35] [Server thread/INFO]: Done (0.780s)! For help, type "help"
+[00:57:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[00:57:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[00:57:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[00:57:35] [VoiceChatServerThread/INFO]: Using server-ip as bind address: 0.0.0.0
+[00:57:35] [VoiceChatServerThread/INFO]: Voice chat server started at 0.0.0.0:24454
+[00:57:47] [User Authenticator #1/INFO]: UUID of player A_MQON is 3c35ab2e-58ce-478a-9340-5ac531e9a889
+[00:57:49] [Server thread/INFO]: A_MQON[/192.168.0.4:41396] logged in with entity id 64 at (-728.6999999880791, 71.0, 689.1596638021999)
+[00:57:49] [Server thread/INFO]: A_MQON joined the game
+[00:58:00] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[00:58:00] [Server thread/INFO]: spark tps<--[HERE]
+[00:58:03] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:58:14] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:58:24] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:58:37] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:58:53] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:59:03] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:59:19] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:59:30] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:01:09] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:03:06] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:37:44] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:37:58] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:40:29] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:53:17] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:53:27] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:53:34] [Server thread/INFO]: A_MQON was slain by Zombie
+[02:16:13] [User Authenticator #2/INFO]: UUID of player Penny_TheServant is a679b084-992b-4dc7-a30f-df02ae0dc34e
+[02:16:14] [Server thread/INFO]: Penny_TheServant[/192.168.0.4:52302] logged in with entity id 11350 at (-787.6747542707288, 73.0, 627.212941716475)
+[02:16:14] [Server thread/INFO]: Penny_TheServant joined the game
+[02:17:03] [Minecraft:sh170 Chat/35] : Penny_TheServant: zzzzzzzzzzzz
+[02:17:14] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:17:28] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:20:08] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:20:24] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:22:33] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:22:50] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:23:03] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:23:19] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:25:54] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:26:09] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:26:36] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:27:34] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:28:01] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:28:18] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:28:46] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:29:10] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:31:05] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:31:41] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:31:51] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:32:02] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:32:14] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:32:25] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:32:37] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:32:47] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:33:17] [Minecraft:sh170 Chat/31] : A_MQON: zzzzzzzz
+[02:33:21] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:33:25] [Minecraft:sh170 Chat/3] : A_MQON: zZzZzZzZzZzZzZzZzZz
+[02:33:33] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:33:41] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:33:44] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:34:08] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:34:18] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:34:28] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:34:38] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:34:50] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:34:55] [Minecraft:sh170 Chat/11] : Penny_TheServant: zzzzzzzzzzz
+[02:35:18] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:35:25] [Server thread/INFO]: Penny_TheServant was slain by Zombie
+[02:35:32] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:35:50] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:36:18] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:36:34] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:36:44] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:37:00] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:37:15] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:37:30] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:37:41] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:37:47] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:37:57] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:38:09] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:38:15] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:38:26] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:38:48] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:38:59] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:39:28] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:39:42] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:39:58] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:40:22] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:40:34] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:41:05] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:41:16] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:42:28] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:42:40] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:42:47] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:43:08] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:43:47] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:44:16] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:44:19] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:44:35] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:44:44] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:44:57] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:45:07] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:45:18] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:45:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:46:12] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:46:36] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:47:49] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:49:19] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:49:29] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:49:33] [Server thread/INFO]: Penny_TheServant was slain by Zombie
+[02:49:41] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:52:05] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:52:23] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:53:02] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:53:15] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:53:29] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:54:38] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:54:44] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:55:01] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:55:17] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:55:23] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:55:38] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:56:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:57:22] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:57:39] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:58:29] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:58:33] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[02:58:49] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:59:15] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:59:29] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:59:39] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:59:53] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:00:03] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:00:13] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:00:23] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:00:34] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:00:44] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:00:54] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:01:07] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:01:18] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:01:28] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:01:40] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:01:50] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:02:02] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:02:12] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:02:23] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:02:29] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:02:34] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:02:57] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:03:32] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:06:54] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:06:57] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:07:40] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:10:15] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:10:26] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:11:12] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:11:22] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:11:36] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:11:55] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:12:16] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:12:25] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:12:54] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:13:41] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:14:11] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:14:13] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:14:23] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:14:51] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:15:44] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:16:02] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:16:38] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:16:57] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:17:03] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:19:12] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:19:30] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:19:57] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:20:16] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:21:06] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:21:06] [Server thread/WARN]: Penny_TheServant moved too quickly! -8.411875680542721,2.84766481314945,-5.072726413763689
+[03:21:09] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:22:05] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:22:12] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:24:22] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:24:32] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:25:09] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:25:23] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:25:56] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:26:17] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:27:29] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:27:57] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:28:28] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:28:28] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:28:47] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:28:50] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:29:08] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:29:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:29:44] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:29:57] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:29:57] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:30:21] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:30:44] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:31:07] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:31:26] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:31:36] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:31:39] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:31:53] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:32:18] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:32:19] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:32:50] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:32:53] [Server thread/INFO]: Penny_TheServant was slain by Zombie
+[03:33:27] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:33:43] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:34:18] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:34:29] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:35:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:36:10] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:36:56] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:37:21] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:37:32] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:38:06] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:38:16] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:38:40] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:38:50] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:38:59] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:39:05] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:39:51] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:40:01] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:40:11] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:40:12] [Server thread/INFO]: Villager Villager['Villager'/6639, l='ServerLevel[world]', x=-738.63, y=73.00, z=511.88] died, message: 'Villager was impaled by Drowned'
+[03:40:47] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:40:48] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:41:01] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:41:01] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:41:18] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:41:23] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:41:37] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:41:38] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:41:49] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:42:03] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:42:14] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:42:26] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:42:52] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:43:08] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:44:21] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:44:23] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:44:47] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:45:18] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:45:48] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:46:17] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:46:18] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:46:38] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:47:22] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:47:36] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:47:37] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:47:58] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:48:10] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:48:12] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:48:38] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:49:11] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:49:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:50:00] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:50:26] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:51:33] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:51:42] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:52:04] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:52:34] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:52:43] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:53:01] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:53:04] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:53:13] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:53:23] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:53:29] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:53:39] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:53:55] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:54:28] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:55:11] [Server thread/INFO]: Penny_TheServant fell from a high place
+[03:55:17] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:55:37] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:55:58] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:56:38] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:56:46] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:56:48] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:57:16] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:57:36] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:57:40] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:58:51] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:59:02] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[03:59:06] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:59:24] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:59:27] [Server thread/INFO]: Penny_TheServant was slain by Zombie
+[03:59:45] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[03:59:50] [Core:sh170 Chat/28]   : Penny_TheServant: zzzzzz
+[03:59:59] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:00:21] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:00:36] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:00:37] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:00:47] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:01:49] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:01:54] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:02:02] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:02:21] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:02:32] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:02:42] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:02:46] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:03:07] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:03:21] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:03:40] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:03:57] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:04:15] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:04:19] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:04:33] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:04:38] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:04:45] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:04:49] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:04:58] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:05:10] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:05:23] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:05:33] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:05:46] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:05:49] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:05:58] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:06:07] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:06:18] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:06:25] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:06:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:06:36] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:06:41] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:06:47] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:06:51] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:06:57] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:07:02] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:07:13] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:07:24] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:07:34] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:07:38] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:07:48] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:07:55] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:08:01] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:08:10] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:08:18] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:08:30] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:08:47] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:09:16] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:10:02] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:11:01] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:11:01] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:11:19] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:11:38] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:12:04] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:12:08] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:12:42] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:13:12] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:13:28] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:13:45] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:13:46] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:13:57] [Server thread/INFO]: Player Penny_TheServant standing on air - force-sending blocks below
+[04:13:57] [Server thread/INFO]: Penny_TheServant lost connection: Disconnected
+[04:13:57] [Server thread/INFO]: Penny_TheServant left the game
+[04:13:57] [Server thread/INFO]: Disconnecting client Penny_TheServant
+[04:14:08] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:15:03] [Server thread/INFO]: A_MQON lost connection: Disconnected
+[04:15:03] [Server thread/INFO]: A_MQON left the game
+[04:15:03] [Server thread/INFO]: Disconnecting client A_MQON
+[04:18:00] [System Info/28]       : Checking for AMP updates...
+[04:18:00] [System Info/31]       : AMP is up to date.
+[04:20:00] [Minecraft Info/11]    : Application stop requested
+[04:20:00] [Server thread/INFO]: Stopping the server
+[04:20:00] [Server thread/INFO]: Stopping server
+[04:20:00] [Server thread/INFO]: Saving players
+[04:20:00] [Server thread/INFO]: Saving worlds
+[04:20:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[04:20:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[04:20:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[04:24:29] [Minecraft:sh170 Info/11] : Server woken from sleep by Login from 192.168.0.4
+[04:24:29] [Minecraft:sh170 Info/11] : Java located at /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
+[04:24:29] [Minecraft:sh170 Info/11] : Using 'Fabric' compatibility mode.
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[04:24:31] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+[04:24:31] [main/INFO]: Mappings not present!
+[04:24:31] [main/INFO]: Loading 45 mods:
+	- fabric-api 0.166.0+26.3
+	   |-- fabric-advancement-api-v1 1.0.1+38c7a2d55d
+	   |-- fabric-api-base 2.0.6+fcdff87f5d
+	   |-- fabric-api-lookup-api-v1 2.0.24+3434d6d95d
+	   |-- fabric-biome-api-v1 20.2.0+423307765d
+	   |-- fabric-block-api-v1 3.1.0+0ae6f9115d
+	   |-- fabric-block-getter-api-v2 2.0.9+3434d6d95d
+	   |-- fabric-command-api-v2 3.1.2+fcdff87f5d
+	   |-- fabric-content-registries-v0 15.0.7+74ed1ea55d
+	   |-- fabric-convention-tags-v2 4.10.5+187b64905d
+	   |-- fabric-crash-report-info-v1 1.0.7+fcdff87f5d
+	   |-- fabric-creative-tab-api-v1 5.0.22+fcdff87f5d
+	   |-- fabric-data-attachment-api-v1 2.2.34+99fb1a765d
+	   |-- fabric-data-generation-api-v1 27.4.3+187b64905d
+	   |-- fabric-debug-api-v1 1.0.5+5af7744b5d
+	   |-- fabric-dimensions-v1 5.1.20+5af7744b5d
+	   |-- fabric-entity-events-v1 6.0.4+3434d6d95d
+	   |-- fabric-events-interaction-v0 5.3.10+b9b88df45d
+	   |-- fabric-game-rule-api-v1 4.0.10+3434d6d95d
+	   |-- fabric-item-api-v1 14.8.1+8f511c9f5d
+	   |-- fabric-lifecycle-events-v1 4.1.9+ffef5f675d
+	   |-- fabric-loot-api-v3 4.0.9+4068fd645d
+	   |-- fabric-menu-api-v1 2.0.31+ed66f0a35d
+	   |-- fabric-message-api-v1 7.1.0+3e5b46335d
+	   |-- fabric-networking-api-v1 6.4.1+c58129785d
+	   |-- fabric-object-builder-api-v1 24.1.13+e2f63d3e5d
+	   |-- fabric-particles-v1 5.0.28+3434d6d95d
+	   |-- fabric-permission-api-v1 1.0.8+fcdff87f5d
+	   |-- fabric-recipe-api-v1 10.0.12+b9b88df45d
+	   |-- fabric-registry-sync-v0 8.0.5+1ca9f6365d
+	   |-- fabric-rendering-fluids-v1 6.0.6+3434d6d95d
+	   |-- fabric-resource-conditions-api-v1 6.2.1+fd3b1d565d
+	   |-- fabric-resource-loader-v0 3.3.27+4fc5413f5d
+	   |-- fabric-resource-loader-v1 3.1.0+5af7744b5d
+	   |-- fabric-serialization-api-v1 2.0.7+74ed1ea55d
+	   |-- fabric-tag-api-v1 2.1.11+fcdff87f5d
+	   |-- fabric-transfer-api-v1 8.0.27+c8357e785d
+	   \-- fabric-transitive-access-wideners-v1 8.1.17+e2f63d3e5d
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 25
+	- lithium 0.26.3+mc26.3
+	- minecraft 26.3
+	- voicechat 2.6.27+26.3
+	   \-- voicechat_api 2.6.27
+[04:24:31] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[04:24:31] [main/INFO]: Loaded configuration file for Lithium: 170 options available, 0 override(s) found.
+[04:24:32] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[04:24:42] [main/INFO]: Compatibility version 20
+[04:24:42] [main/INFO]: Loading plugins
+[04:24:42] [main/INFO]: Loaded 0 plugin(s)
+[04:24:42] [main/INFO]: Initializing plugins
+[04:24:42] [main/INFO]: Initialized 0 plugin(s)
+[04:24:42] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[04:24:45] [Worker-Main-2/INFO]: Loaded 1866 advancements
+[04:24:45] [main/INFO]: Applied 0 biome modifications to 0 of 67 new biomes in 2.031 ms
+[04:24:45] [Server thread/INFO]: Starting minecraft server version 26.3
+[04:24:45] [Server thread/INFO]: Loading properties
+[04:24:45] [Server thread/INFO]: Default game type: SURVIVAL
+[04:24:45] [Server thread/INFO]: Generating keypair
+[04:24:45] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[04:24:45] [Server thread/INFO]: Preparing level "world"
+[04:24:46] [Server thread/INFO]: Loading 0 persistent chunks...
+[04:24:46] [Server thread/INFO]: Time elapsed: 118 ms
+[04:24:46] [Server thread/INFO]: Done (0.793s)! For help, type "help"
+[04:24:46] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[04:24:46] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[04:24:46] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[04:24:46] [VoiceChatServerThread/INFO]: Using server-ip as bind address: 0.0.0.0
+[04:24:46] [VoiceChatServerThread/INFO]: Voice chat server started at 0.0.0.0:24454
+[04:24:48] [User Authenticator #1/INFO]: UUID of player A_MQON is 3c35ab2e-58ce-478a-9340-5ac531e9a889
+[04:24:50] [Server thread/INFO]: A_MQON[/192.168.0.4:47676] logged in with entity id 88 at (-740.3528455100635, 71.0, 682.5760516163173)
+[04:24:50] [Server thread/INFO]: A_MQON joined the game
+[04:25:00] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[04:25:00] [Server thread/INFO]: spark tps<--[HERE]
+[04:25:15] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:26:13] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:26:39] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:28:00] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:28:35] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:29:07] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:29:22] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:29:54] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:31:36] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:31:52] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:32:17] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:32:30] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:33:28] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:37:09] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:37:34] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:37:57] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:38:10] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:38:22] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:38:39] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:39:55] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:40:52] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:41:51] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:43:04] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:43:29] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:44:03] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:44:33] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:45:07] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:46:02] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:46:13] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:46:38] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:46:54] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:47:05] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:47:27] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:47:37] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:47:48] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[04:47:52] [Server thread/INFO]: A_MQON lost connection: Disconnected
+[04:47:52] [Server thread/INFO]: A_MQON left the game
+[04:47:52] [Server thread/INFO]: Disconnecting client A_MQON
+[04:52:00] [Minecraft Info/44]    : Application stop requested
+[04:52:00] [Server thread/INFO]: Stopping the server
+[04:52:00] [Server thread/INFO]: Stopping server
+[04:52:00] [Server thread/INFO]: Saving players
+[04:52:00] [Server thread/INFO]: Saving worlds
+[04:52:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[04:52:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[04:52:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[08:03:38] [System Info/34]       : Stop requested: SIGINT Received
+[08:03:38] [System Notice/34]     : AMP shutdown requested.
+[08:03:38] [System Notice/34]     : Stopping Application...
+[08:03:38] [System Notice/34]     : Stopping Web Server...
+[08:03:38] [System Info/42]       : Web server shutdown.
+[08:03:38] [System Notice/42]     : Goodbye!
+I miss you Casper. <3

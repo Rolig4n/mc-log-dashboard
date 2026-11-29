@@ -1,0 +1,1367 @@
+﻿[00:00:00] [Core Info] : Rollover from previous log file: /home/amp/.ampdata/instances/teste-servidor01/AMP_Logs/AMPLOG_2026-11-20 00-00-00.log
+[00:00:00] [System Activity/34]   : Creating Backup: Scheduled Backup
+[00:00:00] [Server thread/INFO]: Saving the game (this may take a moment!)
+[00:00:00] [Server thread/INFO]: Saved the game
+[00:00:00] [Server thread/INFO]: Automatic saving is now disabled
+[00:00:07] [Server thread/INFO]: Automatic saving is now enabled
+[00:01:55] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:02:05] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:02:54] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:03:11] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:03:43] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:04:35] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:04:57] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:05:32] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:05:50] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:06:11] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:06:53] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:08:25] [Server thread/INFO]: A_MQON lost connection: Disconnected
+[00:08:25] [Server thread/INFO]: A_MQON left the game
+[00:08:25] [Server thread/INFO]: Disconnecting client A_MQON
+[00:08:42] [User Authenticator #5/INFO]: UUID of player A_MQON is 3c35ab2e-58ce-478a-9340-5ac531e9a889
+[00:08:42] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:08:45] [Server thread/INFO]: A_MQON[/192.168.0.4:42064] logged in with entity id 52687 at (-725.067347422297, 71.0, 681.5241473232317)
+[00:08:45] [Server thread/INFO]: A_MQON joined the game
+[00:09:19] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:10:07] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:10:13] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:10:43] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:10:57] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:11:15] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:11:25] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:11:41] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:12:06] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:12:17] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:12:34] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:12:45] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:13:06] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:13:16] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:13:28] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:13:37] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:13:45] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:13:53] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:14:06] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:15:08] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:16:31] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:16:52] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:17:24] [User Authenticator #6/INFO]: UUID of player FelpsOChef is 3f5dfc1c-886c-4bbf-a453-264ff147e6ab
+[00:17:35] [Server thread/INFO]: FelpsOChef[/192.168.0.4:49158] logged in with entity id 57418 at (-286.5, 67.0, 53.5)
+[00:17:35] [Server thread/INFO]: FelpsOChef joined the game
+[00:17:56] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:18:58] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:20:41] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:20:50] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:21:13] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:21:21] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:21:25] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:21:27] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:21:37] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:21:48] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:22:04] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:22:07] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:22:18] [Server thread/INFO]: FelpsOChef has made the advancement [Acquire Hardware]
+[00:22:33] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:22:47] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:22:58] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:23:05] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:23:15] [Server thread/INFO]: FelpsOChef was slain by Zombie
+[00:23:22] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:23:26] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:23:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:23:33] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:23:37] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:23:45] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:23:49] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:24:20] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:24:20] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:24:23] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:24:42] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:24:53] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:25:09] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:25:21] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:25:37] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:25:42] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:26:26] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:26:30] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:26:54] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:27:20] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:27:37] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:27:39] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:27:52] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:28:10] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:28:12] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:28:36] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:28:48] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:29:24] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:29:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:29:34] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:30:14] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:30:29] [Server thread/INFO]: FelpsOChef has made the advancement [Suit Up]
+[00:30:33] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:30:35] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:31:29] [Server thread/INFO]: FelpsOChef has made the advancement [Diamonds!]
+[00:31:37] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:31:54] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:32:45] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:33:05] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:33:18] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:33:25] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:34:04] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:34:37] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:34:48] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:35:07] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:35:34] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:35:37] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:35:40] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:35:52] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:35:58] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:36:03] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:36:06] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:36:12] [Server thread/INFO]: FelpsOChef has made the advancement [Monster Hunter]
+[00:36:14] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:36:14] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:36:27] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:36:28] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:36:46] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:36:55] [User Authenticator #7/INFO]: UUID of player Rolig4n is b0fc5630-a939-435d-8f5d-4f0390620fce
+[00:36:58] [Server thread/INFO]: Rolig4n[/192.168.0.7:55773] logged in with entity id 67644 at (-829.0216168944506, 75.0, 578.7606069544638)
+[00:36:58] [Server thread/INFO]: Rolig4n joined the game
+[00:37:05] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:37:56] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:37:59] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:38:01] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[00:38:01] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:38:06] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:38:11] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[00:38:16] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:38:17] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:38:29] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:38:29] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[00:38:41] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[00:39:33] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:39:49] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:39:50] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:40:08] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:40:28] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:40:30] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:40:33] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[00:40:37] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:40:38] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:40:46] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:40:52] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:41:09] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:41:21] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:41:25] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:41:25] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:41:36] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:41:40] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:41:42] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[00:41:50] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:42:20] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:42:35] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:42:42] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[00:42:42] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:43:13] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:43:23] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:43:24] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:43:31] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:43:37] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[00:43:47] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:43:49] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:44:09] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:44:20] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:44:53] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:45:05] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:45:08] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[00:45:16] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:45:32] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:45:49] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:46:14] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:46:37] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[00:46:39] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:46:57] [Server thread/INFO]: Rolig4n has made the advancement [Cover Me with Diamonds]
+[00:46:58] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:47:39] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:48:17] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:48:32] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:49:11] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:49:19] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:49:29] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:49:42] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:49:47] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:50:33] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:50:41] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:51:09] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:51:20] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[00:51:48] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:52:18] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:52:29] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:52:42] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:52:56] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[00:54:07] [Server thread/INFO]: A_MQON lost connection: Disconnected
+[00:54:07] [Server thread/INFO]: A_MQON left the game
+[00:54:07] [Server thread/INFO]: Disconnecting client A_MQON
+[00:59:03] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:59:16] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:59:33] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[00:59:48] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:00:09] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:00:54] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:00:56] [Server thread/INFO]: A_MQON (/192.168.0.4:45522) lost connection: Disconnected
+[01:00:56] [User Authenticator #8/INFO]: UUID of player A_MQON is 3c35ab2e-58ce-478a-9340-5ac531e9a889
+[01:00:57] [User Authenticator #9/INFO]: UUID of player A_MQON is 3c35ab2e-58ce-478a-9340-5ac531e9a889
+[01:01:01] [Server thread/INFO]: A_MQON[/192.168.0.4:45532] logged in with entity id 75994 at (-716.3000000119209, 63.5625, 679.3000000119209)
+[01:01:01] [Server thread/INFO]: A_MQON joined the game
+[01:01:36] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:02:20] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:02:23] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:02:45] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:03:10] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:03:29] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:03:58] [Server thread/INFO]: Rolig4n lost connection: Disconnected
+[01:03:58] [Server thread/INFO]: Rolig4n left the game
+[01:03:58] [Server thread/INFO]: Disconnecting client Rolig4n
+[01:03:58] [Server thread/WARN]: handleDisconnection() called twice
+[01:04:09] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:04:23] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:04:34] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:04:57] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:05:00] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:05:27] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:06:03] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:06:13] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:06:49] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:07:37] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:07:41] [System Activity/23]   : Authentication attempt for user sh170 from 127.0.0.1
+[01:07:41] [System Activity/5]    : Authentication success
+[01:07:42] [System:sh170 Info/30] : Checking for AMP updates...
+[01:07:42] [System:sh170 Info/30] : AMP is up to date.
+[01:07:48] [System:sh170 Warning/23] : Slow response: MinecraftModule.RefreshVersionListsIfStale took 5730ms to complete.
+[01:08:05] [API:sh170 Activity/30] : Changing setting MinecraftModule.Minecraft.ResourcePackURL to aquele - From The Fog Skin Pack Creator.zip
+[01:08:32] [API:sh170 Activity/30] : Changing setting MinecraftModule.Minecraft.ResourcePackURL to https://github.com/Rolig4n/aquele_pacote_de_recurso/blob/b50d2d593408e3cbd602e9046c175f52b1e5efc3/aquele+-+From+The+Fog+Skin+Pack+Creator.zip
+[01:09:04] [Core:sh170 Activity/5] : Sent to console: `/say Saiam q preciso atualizar as coisas`
+[01:09:06] [Server thread/INFO]: A_MQON lost connection: Disconnected
+[01:09:06] [Server thread/INFO]: A_MQON left the game
+[01:09:06] [Server thread/INFO]: Disconnecting client A_MQON
+[01:09:10] [Server thread/INFO]: Manel_Croft lost connection: Disconnected
+[01:09:10] [Server thread/INFO]: Manel_Croft left the game
+[01:09:10] [Server thread/INFO]: Disconnecting client Manel_Croft
+[01:09:56] [Server thread/INFO]: FelpsOChef lost connection: Disconnected
+[01:09:56] [Server thread/INFO]: FelpsOChef left the game
+[01:09:56] [Server thread/INFO]: Disconnecting client FelpsOChef
+[01:10:11] [User Authenticator #10/INFO]: UUID of player A_MQON is 3c35ab2e-58ce-478a-9340-5ac531e9a889
+[01:10:11] [Core:sh170 Activity/26] : Restarting the application.
+[01:10:11] [Minecraft:sh170 Info/26] : Application stop requested
+[01:10:11] [Server thread/INFO]: Stopping the server
+[01:10:12] [Server thread/INFO]: Stopping server
+[01:10:12] [Server thread/INFO]: Saving players
+[01:10:12] [Server thread/INFO]: Saving worlds
+[01:10:12] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[01:10:12] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[01:10:12] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[01:10:12] [Minecraft:sh170 Info/26] : Java located at /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
+[01:10:12] [Minecraft:sh170 Info/26] : Using 'Fabric' compatibility mode.
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[01:10:14] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+[01:10:14] [main/INFO]: Mappings not present!
+[01:10:14] [main/INFO]: Loading 45 mods:
+	- fabric-api 0.166.0+26.3
+	   |-- fabric-advancement-api-v1 1.0.1+38c7a2d55d
+	   |-- fabric-api-base 2.0.6+fcdff87f5d
+	   |-- fabric-api-lookup-api-v1 2.0.24+3434d6d95d
+	   |-- fabric-biome-api-v1 20.2.0+423307765d
+	   |-- fabric-block-api-v1 3.1.0+0ae6f9115d
+	   |-- fabric-block-getter-api-v2 2.0.9+3434d6d95d
+	   |-- fabric-command-api-v2 3.1.2+fcdff87f5d
+	   |-- fabric-content-registries-v0 15.0.7+74ed1ea55d
+	   |-- fabric-convention-tags-v2 4.10.5+187b64905d
+	   |-- fabric-crash-report-info-v1 1.0.7+fcdff87f5d
+	   |-- fabric-creative-tab-api-v1 5.0.22+fcdff87f5d
+	   |-- fabric-data-attachment-api-v1 2.2.34+99fb1a765d
+	   |-- fabric-data-generation-api-v1 27.4.3+187b64905d
+	   |-- fabric-debug-api-v1 1.0.5+5af7744b5d
+	   |-- fabric-dimensions-v1 5.1.20+5af7744b5d
+	   |-- fabric-entity-events-v1 6.0.4+3434d6d95d
+	   |-- fabric-events-interaction-v0 5.3.10+b9b88df45d
+	   |-- fabric-game-rule-api-v1 4.0.10+3434d6d95d
+	   |-- fabric-item-api-v1 14.8.1+8f511c9f5d
+	   |-- fabric-lifecycle-events-v1 4.1.9+ffef5f675d
+	   |-- fabric-loot-api-v3 4.0.9+4068fd645d
+	   |-- fabric-menu-api-v1 2.0.31+ed66f0a35d
+	   |-- fabric-message-api-v1 7.1.0+3e5b46335d
+	   |-- fabric-networking-api-v1 6.4.1+c58129785d
+	   |-- fabric-object-builder-api-v1 24.1.13+e2f63d3e5d
+	   |-- fabric-particles-v1 5.0.28+3434d6d95d
+	   |-- fabric-permission-api-v1 1.0.8+fcdff87f5d
+	   |-- fabric-recipe-api-v1 10.0.12+b9b88df45d
+	   |-- fabric-registry-sync-v0 8.0.5+1ca9f6365d
+	   |-- fabric-rendering-fluids-v1 6.0.6+3434d6d95d
+	   |-- fabric-resource-conditions-api-v1 6.2.1+fd3b1d565d
+	   |-- fabric-resource-loader-v0 3.3.27+4fc5413f5d
+	   |-- fabric-resource-loader-v1 3.1.0+5af7744b5d
+	   |-- fabric-serialization-api-v1 2.0.7+74ed1ea55d
+	   |-- fabric-tag-api-v1 2.1.11+fcdff87f5d
+	   |-- fabric-transfer-api-v1 8.0.27+c8357e785d
+	   \-- fabric-transitive-access-wideners-v1 8.1.17+e2f63d3e5d
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 25
+	- lithium 0.26.3+mc26.3
+	- minecraft 26.3
+	- voicechat 2.6.27+26.3
+	   \-- voicechat_api 2.6.27
+[01:10:14] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[01:10:14] [main/INFO]: Loaded configuration file for Lithium: 170 options available, 0 override(s) found.
+[01:10:15] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[01:10:25] [main/INFO]: Compatibility version 20
+[01:10:25] [main/INFO]: Loading plugins
+[01:10:25] [main/INFO]: Loaded 0 plugin(s)
+[01:10:25] [main/INFO]: Initializing plugins
+[01:10:25] [main/INFO]: Initialized 0 plugin(s)
+[01:10:25] [main/WARN]: You specified a resource pack without providing a sha1 hash. Pack will be updated on the client only if you change the name of the pack.
+[01:10:25] [main/WARN]: resource-pack-id missing, using default of c489feb7-f26a-32c8-9e78-775b73640a39
+[01:10:25] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[01:10:29] [Worker-Main-1/INFO]: Loaded 1909 advancements
+[01:10:29] [Worker-Main-3/WARN]: Invalid path in datapack: lunareclipse.watching:function/THIS IS NOT A BUG IT IS INTENTIONAL - $FTF_DATAPACK.mcfunction, ignoring
+[01:10:29] [main/INFO]: Applied 0 biome modifications to 0 of 67 new biomes in 2.362 ms
+[01:10:29] [Server thread/INFO]: Starting minecraft server version 26.3
+[01:10:29] [Server thread/INFO]: Loading properties
+[01:10:29] [Server thread/INFO]: Default game type: SURVIVAL
+[01:10:29] [Server thread/INFO]: Generating keypair
+[01:10:30] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[01:10:30] [Server thread/INFO]: Preparing level "world"
+[01:10:30] [Server thread/INFO]: Loading 0 persistent chunks...
+[01:10:30] [Server thread/INFO]: Time elapsed: 16 ms
+[01:10:30] [Server thread/INFO]: Done (0.661s)! For help, type "help"
+[01:10:30] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[01:10:30] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[01:10:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[01:10:31] [VoiceChatServerThread/INFO]: Using server-ip as bind address: 0.0.0.0
+[01:10:31] [VoiceChatServerThread/INFO]: Voice chat server started at 0.0.0.0:24454
+[01:10:33] [User Authenticator #1/INFO]: UUID of player A_MQON is 3c35ab2e-58ce-478a-9340-5ac531e9a889
+[01:10:35] [Server thread/INFO]: A_MQON[/192.168.0.4:40084] logged in with entity id 66 at (-723.6174548493066, 71.0, 681.195268808602)
+[01:10:35] [Server thread/INFO]: A_MQON joined the game
+[01:10:45] [User Authenticator #2/INFO]: UUID of player Manel_Croft is e447c6a3-5adc-4dd7-8d14-93ae78b75cec
+[01:10:47] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:10:49] [Server thread/INFO]: Manel_Croft[/192.168.0.4:35832] logged in with entity id 371 at (-844.6999999880791, 71.0, 512.44784498713)
+[01:10:49] [Server thread/INFO]: Manel_Croft joined the game
+[01:10:54] [User Authenticator #3/INFO]: UUID of player Rolig4n is b0fc5630-a939-435d-8f5d-4f0390620fce
+[01:10:55] [Server thread/INFO]: Rolig4n[/192.168.0.7:62171] logged in with entity id 527 at (-804.7917641089412, 96.0, 504.23396134735435)
+[01:10:55] [Server thread/INFO]: Rolig4n joined the game
+[01:11:00] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[01:11:00] [Server thread/INFO]: spark tps<--[HERE]
+[01:11:35] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:11:49] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:12:00] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:12:03] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:12:14] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:12:19] [User Authenticator #4/INFO]: UUID of player FelpsOChef is 3f5dfc1c-886c-4bbf-a453-264ff147e6ab
+[01:12:22] [Server thread/INFO]: FelpsOChef[/192.168.0.4:54732] logged in with entity id 1103 at (-721.2209171928688, 63.0, 680.6964722920989)
+[01:12:22] [Server thread/INFO]: FelpsOChef joined the game
+[01:12:33] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:12:39] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:12:43] [Server thread/INFO]: FelpsOChef has made the advancement [Stone Age]
+[01:12:57] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:12:59] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:13:39] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:13:53] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:14:05] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:14:10] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:14:11] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:14:19] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:14:21] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:14:40] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:14:45] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:14:54] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:15:02] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:15:06] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:15:16] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:15:23] [Server thread/WARN]: FelpsOChef moved too quickly! -0.013854566844088367,-10.221069856431775,-0.05531863654789504
+[01:15:25] [Server thread/INFO]: FelpsOChef fell from a high place
+[01:15:28] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:15:29] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:15:32] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:15:32] [Server thread/WARN]: FelpsOChef moved too quickly! -5.393295933558761,-2.768476202412984,8.109271788980166
+[01:15:39] [Server thread/INFO]: A_MQON was slain by Piglin
+[01:15:40] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:15:43] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:15:52] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:15:56] [Server thread/INFO]: Manel_Croft was blown up by Creeper
+[01:16:05] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:16:15] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:16:16] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:16:32] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:16:43] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:17:00] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:17:09] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:17:13] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:17:23] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:17:33] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:17:36] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:17:44] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:18:04] [Server thread/INFO]: A_MQON tried to swim in lava
+[01:18:06] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:18:23] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:18:25] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:18:40] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:18:50] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:18:51] [Minecraft:sh170 Chat/31] : Manel_Croft: ta todo bugado o herobrine
+[01:18:56] [Minecraft:sh170 Chat/28] : Manel_Croft: ta todo roxo e preto
+[01:19:01] [Minecraft:sh170 Chat/25] : Manel_Croft: magenta
+[01:19:09] [Minecraft:sh170 Chat/25] : A_MQON: n é mais o herobrine apsndaspdasndpa
+[01:19:57] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:20:01] [Server thread/INFO]: FelpsOChef has made the advancement [Sweet Dreams]
+[01:20:07] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:20:08] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:20:30] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:20:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:20:31] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:20:43] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:20:45] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:20:48] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:20:55] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:21:00] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:21:00] [Server thread/INFO]: Rolig4n was slain by Zombie
+[01:21:10] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:21:11] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:21:22] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:21:31] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:21:34] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:21:41] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:21:45] [Server thread/INFO]: Player FelpsOChef standing on air - force-sending blocks below
+[01:21:48] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:21:50] [Server thread/INFO]: FelpsOChef lost connection: Disconnected
+[01:21:50] [Server thread/INFO]: FelpsOChef left the game
+[01:21:50] [Server thread/INFO]: Disconnecting client FelpsOChef
+[01:22:03] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:22:56] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:23:58] [Server thread/INFO]: Rolig4n burned to death
+[01:23:58] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:24:11] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:24:25] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:24:36] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:25:08] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:25:17] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:25:28] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:25:32] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:26:00] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:26:03] [Server thread/INFO]: Rolig4n was slain by Piglin
+[01:26:12] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:26:24] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:26:47] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:27:06] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:27:12] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:27:18] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:27:38] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:27:40] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:27:42] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:27:56] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:28:01] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:28:15] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:28:23] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:28:28] [Server thread/INFO]: Manel_Croft has made the advancement [Take Aim]
+[01:28:33] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:28:50] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:29:01] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:29:12] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:29:35] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:29:50] [User Authenticator #5/INFO]: UUID of player Narking is e77389bb-3283-4822-ac18-cf54645a55df
+[01:30:01] [Server thread/INFO]: Narking[/192.168.0.4:54956] logged in with entity id 13199 at (-293.5, 70.0, 46.5)
+[01:30:01] [Server thread/INFO]: Narking joined the game
+[01:30:17] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:30:31] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:30:32] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:30:41] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:30:45] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:30:49] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:30:57] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:31:00] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:31:08] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:31:19] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:31:30] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:31:36] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:31:42] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:31:47] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:32:02] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:32:15] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:32:23] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:32:34] [Server thread/INFO]: A_MQON tried to swim in lava
+[01:32:36] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:32:44] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:32:46] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:32:51] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:33:02] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:33:11] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:33:20] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:33:33] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:33:49] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:34:09] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:34:42] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:34:45] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:34:56] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:35:12] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:35:23] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:35:27] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:35:39] [Server thread/INFO]: Player Manel_Croft standing on air - force-sending blocks below
+[01:35:46] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:35:49] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:36:01] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:36:09] [Minecraft:sh170 Chat/28] : Narking: oi
+[01:36:10] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:36:15] [Minecraft:sh170 Chat/18] : Manel_Croft: oi
+[01:36:19] [Server thread/INFO]: Rolig4n has completed the challenge [Return to Sender]
+[01:36:26] [Server thread/INFO]: Narking has made the advancement [Sweet Dreams]
+[01:36:33] [Server thread/INFO]: Manel_Croft lost connection: Disconnected
+[01:36:33] [Server thread/INFO]: Manel_Croft left the game
+[01:36:33] [Server thread/INFO]: Disconnecting client Manel_Croft
+[01:37:00] [System Info/18]       : Checking for AMP updates...
+[01:37:00] [System Info/18]       : AMP is up to date.
+[01:37:20] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:38:00] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:38:00] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:38:23] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:38:48] [Server thread/INFO]: Rolig4n tried to swim in lava
+[01:38:49] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:38:51] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:39:03] [Server thread/INFO]: Narking has made the advancement [Stone Age]
+[01:39:16] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:39:30] [Server thread/INFO]: Narking has made the advancement [Getting an Upgrade]
+[01:39:45] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:39:47] [Server thread/INFO]: A_MQON tried to swim in lava
+[01:40:21] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:40:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:40:57] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:41:24] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:42:14] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:42:23] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:42:26] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:42:31] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:42:43] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:43:04] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:43:38] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:43:41] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:43:42] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:43:54] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:44:05] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:44:28] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:44:32] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:44:52] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:45:02] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:45:14] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:45:16] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:45:19] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:45:26] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:45:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:45:39] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:45:47] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:45:52] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:46:05] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:46:06] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:46:16] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:46:59] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:47:30] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:49:09] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:49:38] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:49:54] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:50:04] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:50:31] [Minecraft:sh170 Chat/18] : A_MQON: zZzZzZzZzZzZzZzZzZzZzZ
+[01:50:57] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:51:16] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:51:20] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:51:20] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:51:43] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:51:54] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:52:30] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:53:02] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:53:14] [Server thread/INFO]: Narking has made the advancement [Acquire Hardware]
+[01:53:30] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:53:32] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:54:13] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:54:26] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:54:27] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:54:39] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:54:40] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:55:39] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:55:48] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[01:56:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:56:52] [Server thread/INFO]: Narking has made the advancement [The Parrots and the Bats]
+[01:57:14] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[01:58:15] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:58:41] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:59:05] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:59:21] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:59:45] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[01:59:58] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:00:26] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:00:49] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:00:55] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:01:10] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:01:13] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:02:05] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:02:13] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:02:21] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:02:36] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:02:44] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:03:57] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:04:12] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:04:22] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:04:52] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:05:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:05:52] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:05:55] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:05:56] [Server thread/INFO]: Narking has made the advancement [Monster Hunter]
+[02:06:06] [Server thread/INFO]: Rolig4n has made the advancement [The Parrots and the Bats]
+[02:06:09] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:06:12] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:06:26] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:06:38] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:07:03] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:07:17] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:08:35] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:09:49] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:10:54] [Server thread/INFO]: Narking lost connection: Disconnected
+[02:10:54] [Server thread/INFO]: Narking left the game
+[02:10:54] [Server thread/INFO]: Disconnecting client Narking
+[02:11:21] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:11:34] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:12:37] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:12:52] [Server thread/INFO]: Player Rolig4n standing on air - force-sending blocks below
+[02:13:02] [Server thread/INFO]: Rolig4n lost connection: Disconnected
+[02:13:02] [Server thread/INFO]: Rolig4n left the game
+[02:13:02] [Server thread/INFO]: Disconnecting client Rolig4n
+[02:13:15] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:15:14] [User Authenticator #6/INFO]: UUID of player Narking is e77389bb-3283-4822-ac18-cf54645a55df
+[02:15:20] [Server thread/INFO]: Narking[/192.168.0.4:50266] logged in with entity id 33352 at (-714.6999999880791, 94.0, 182.67533555751356)
+[02:15:20] [Server thread/INFO]: Narking joined the game
+[02:16:47] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:17:14] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:17:45] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:17:55] [Server thread/INFO]: A_MQON was obliterated by a sonically-charged shriek
+[02:17:58] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:18:24] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:18:47] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:18:47] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:18:58] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:20:02] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:20:30] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:20:32] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:21:09] [Server thread/INFO]: Narking lost connection: Disconnected
+[02:21:09] [Server thread/INFO]: Narking left the game
+[02:21:09] [Server thread/INFO]: Disconnecting client Narking
+[02:21:25] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:21:38] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:22:17] [User Authenticator #7/INFO]: UUID of player Narking is e77389bb-3283-4822-ac18-cf54645a55df
+[02:22:24] [Server thread/INFO]: Narking[/192.168.0.4:54066] logged in with entity id 36377 at (-764.4160817991175, 96.0, 407.82074938757347)
+[02:22:24] [Server thread/INFO]: Narking joined the game
+[02:22:37] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:22:47] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:23:19] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:23:22] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:23:56] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:24:20] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:24:28] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:24:33] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:25:42] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:26:01] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:26:16] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:26:37] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:26:42] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:27:07] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:27:47] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:27:57] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:28:02] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:28:28] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:28:48] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:29:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:30:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:31:57] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:32:50] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:33:11] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:33:35] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:33:56] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:34:28] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:34:40] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:35:59] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:36:45] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:37:03] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:37:05] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:37:23] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:37:24] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:37:36] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:37:37] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:37:54] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:38:10] [Server thread/INFO]: Narking has made the advancement [Isn't It Iron Pick?]
+[02:38:19] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:38:30] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:38:50] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:39:06] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:39:09] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:39:17] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:39:19] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:39:30] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:39:30] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:39:40] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:39:50] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:40:00] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:40:11] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:40:21] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:40:31] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:40:41] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:40:51] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:41:06] [Server thread/INFO]: A_MQON tried to swim in lava
+[02:41:08] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:41:19] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:41:29] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:41:40] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:41:53] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:41:53] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:42:04] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:42:11] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:42:14] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:42:24] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:42:25] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:42:35] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:42:37] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:42:45] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:42:51] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:42:56] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:43:07] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:43:09] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:43:18] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:43:21] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:43:28] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:43:39] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:43:41] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:43:49] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:43:56] [Minecraft:sh170 Chat/25] : Narking: zzzz
+[02:43:59] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:44:08] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:44:10] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:44:21] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:44:30] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:44:32] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:44:43] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:44:53] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:45:03] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:45:18] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:45:31] [Server thread/INFO]: A_MQON tried to swim in lava
+[02:45:32] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:45:50] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:46:01] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:46:54] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:50:12] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:50:27] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:51:32] [Server thread/INFO]: Player Narking standing on air - force-sending blocks below
+[02:52:09] [Server thread/INFO]: Narking lost connection: Disconnected
+[02:52:09] [Server thread/INFO]: Narking left the game
+[02:52:09] [Server thread/INFO]: Disconnecting client Narking
+[02:52:10] [Server thread/INFO]: Player A_MQON standing on air - force-sending blocks below
+[02:53:07] [Server thread/INFO]: A_MQON lost connection: Disconnected
+[02:53:07] [Server thread/INFO]: A_MQON left the game
+[02:53:07] [Server thread/INFO]: Disconnecting client A_MQON
+[02:58:00] [Minecraft Info/31]    : Application stop requested
+[02:58:00] [Server thread/INFO]: Stopping the server
+[02:58:00] [Server thread/INFO]: Stopping server
+[02:58:00] [Server thread/INFO]: Saving players
+[02:58:00] [Server thread/INFO]: Saving worlds
+[02:58:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[02:58:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[02:58:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[07:37:00] [System Info/31]       : Checking for AMP updates...
+[07:37:10] [System Warning/25]    : Unable to fetch the AMP release manifest from https://cdn-downloads.c7rs.com/AMP/manifest.json: Resource temporarily unavailable (cdn-downloads.c7rs.com:443)
+[07:37:10] [System Warning/25]    : Unable to query version information.
+[13:37:00] [System Info/24]       : Checking for AMP updates...
+[13:37:10] [System Warning/25]    : Unable to fetch the AMP release manifest from https://cdn-downloads.c7rs.com/AMP/manifest.json: Resource temporarily unavailable (cdn-downloads.c7rs.com:443)
+[13:37:10] [System Warning/25]    : Unable to query version information.
+[13:43:28] [Minecraft:sh170 Info/31] : Server woken from sleep by Login from 192.168.0.4
+[13:43:28] [Minecraft:sh170 Info/31] : Java located at /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
+[13:43:28] [Minecraft:sh170 Info/31] : Using 'Fabric' compatibility mode.
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[13:43:29] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+[13:43:29] [main/INFO]: Mappings not present!
+[13:43:29] [main/INFO]: Loading 45 mods:
+	- fabric-api 0.166.0+26.3
+	   |-- fabric-advancement-api-v1 1.0.1+38c7a2d55d
+	   |-- fabric-api-base 2.0.6+fcdff87f5d
+	   |-- fabric-api-lookup-api-v1 2.0.24+3434d6d95d
+	   |-- fabric-biome-api-v1 20.2.0+423307765d
+	   |-- fabric-block-api-v1 3.1.0+0ae6f9115d
+	   |-- fabric-block-getter-api-v2 2.0.9+3434d6d95d
+	   |-- fabric-command-api-v2 3.1.2+fcdff87f5d
+	   |-- fabric-content-registries-v0 15.0.7+74ed1ea55d
+	   |-- fabric-convention-tags-v2 4.10.5+187b64905d
+	   |-- fabric-crash-report-info-v1 1.0.7+fcdff87f5d
+	   |-- fabric-creative-tab-api-v1 5.0.22+fcdff87f5d
+	   |-- fabric-data-attachment-api-v1 2.2.34+99fb1a765d
+	   |-- fabric-data-generation-api-v1 27.4.3+187b64905d
+	   |-- fabric-debug-api-v1 1.0.5+5af7744b5d
+	   |-- fabric-dimensions-v1 5.1.20+5af7744b5d
+	   |-- fabric-entity-events-v1 6.0.4+3434d6d95d
+	   |-- fabric-events-interaction-v0 5.3.10+b9b88df45d
+	   |-- fabric-game-rule-api-v1 4.0.10+3434d6d95d
+	   |-- fabric-item-api-v1 14.8.1+8f511c9f5d
+	   |-- fabric-lifecycle-events-v1 4.1.9+ffef5f675d
+	   |-- fabric-loot-api-v3 4.0.9+4068fd645d
+	   |-- fabric-menu-api-v1 2.0.31+ed66f0a35d
+	   |-- fabric-message-api-v1 7.1.0+3e5b46335d
+	   |-- fabric-networking-api-v1 6.4.1+c58129785d
+	   |-- fabric-object-builder-api-v1 24.1.13+e2f63d3e5d
+	   |-- fabric-particles-v1 5.0.28+3434d6d95d
+	   |-- fabric-permission-api-v1 1.0.8+fcdff87f5d
+	   |-- fabric-recipe-api-v1 10.0.12+b9b88df45d
+	   |-- fabric-registry-sync-v0 8.0.5+1ca9f6365d
+	   |-- fabric-rendering-fluids-v1 6.0.6+3434d6d95d
+	   |-- fabric-resource-conditions-api-v1 6.2.1+fd3b1d565d
+	   |-- fabric-resource-loader-v0 3.3.27+4fc5413f5d
+	   |-- fabric-resource-loader-v1 3.1.0+5af7744b5d
+	   |-- fabric-serialization-api-v1 2.0.7+74ed1ea55d
+	   |-- fabric-tag-api-v1 2.1.11+fcdff87f5d
+	   |-- fabric-transfer-api-v1 8.0.27+c8357e785d
+	   \-- fabric-transitive-access-wideners-v1 8.1.17+e2f63d3e5d
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 25
+	- lithium 0.26.3+mc26.3
+	- minecraft 26.3
+	- voicechat 2.6.27+26.3
+	   \-- voicechat_api 2.6.27
+[13:43:30] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[13:43:30] [main/INFO]: Loaded configuration file for Lithium: 170 options available, 0 override(s) found.
+[13:43:31] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[13:43:40] [main/INFO]: Compatibility version 20
+[13:43:40] [main/INFO]: Loading plugins
+[13:43:40] [main/INFO]: Loaded 0 plugin(s)
+[13:43:40] [main/INFO]: Initializing plugins
+[13:43:40] [main/INFO]: Initialized 0 plugin(s)
+[13:43:40] [main/WARN]: You specified a resource pack without providing a sha1 hash. Pack will be updated on the client only if you change the name of the pack.
+[13:43:40] [main/WARN]: resource-pack-id missing, using default of c489feb7-f26a-32c8-9e78-775b73640a39
+[13:43:40] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[13:43:43] [Worker-Main-3/INFO]: Loaded 1909 advancements
+[13:43:44] [Worker-Main-1/WARN]: Invalid path in datapack: lunareclipse.watching:function/THIS IS NOT A BUG IT IS INTENTIONAL - $FTF_DATAPACK.mcfunction, ignoring
+[13:43:44] [main/INFO]: Applied 0 biome modifications to 0 of 67 new biomes in 2.226 ms
+[13:43:44] [Server thread/INFO]: Starting minecraft server version 26.3
+[13:43:44] [Server thread/INFO]: Loading properties
+[13:43:44] [Server thread/INFO]: Default game type: SURVIVAL
+[13:43:44] [Server thread/INFO]: Generating keypair
+[13:43:44] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[13:43:45] [Server thread/INFO]: Preparing level "world"
+[13:43:45] [Server thread/INFO]: Loading 0 persistent chunks...
+[13:43:45] [Server thread/INFO]: Time elapsed: 18 ms
+[13:43:45] [Server thread/INFO]: Done (0.626s)! For help, type "help"
+[13:43:45] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[13:43:45] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[13:43:45] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[13:43:45] [VoiceChatServerThread/INFO]: Using server-ip as bind address: 0.0.0.0
+[13:43:45] [VoiceChatServerThread/INFO]: Voice chat server started at 0.0.0.0:24454
+[13:43:48] [User Authenticator #1/INFO]: UUID of player A_MQON is 3c35ab2e-58ce-478a-9340-5ac531e9a889
+[13:43:51] [Server thread/INFO]: A_MQON[/192.168.0.4:39522] logged in with entity id 92 at (-757.8436505419215, 71.0, 684.6752677000276)
+[13:43:51] [Server thread/INFO]: A_MQON joined the game
+[13:44:00] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[13:44:00] [Server thread/INFO]: spark tps<--[HERE]
+[13:44:00] [Server thread/WARN]: A_MQON was kicked for floating too long!
+[13:44:00] [Server thread/INFO]: A_MQON lost connection: Flying is not enabled on this server
+[13:44:00] [Server thread/INFO]: A_MQON left the game
+[13:44:00] [Server thread/INFO]: Disconnecting client A_MQON
+[13:49:00] [Minecraft Info/34]    : Application stop requested
+[13:49:00] [Server thread/INFO]: Stopping the server
+[13:49:00] [Server thread/INFO]: Stopping server
+[13:49:00] [Server thread/INFO]: Saving players
+[13:49:00] [Server thread/INFO]: Saving worlds
+[13:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[13:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[13:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[13:53:44] [Minecraft:sh170 Info/24] : Server woken from sleep by Login from 192.168.0.4
+[13:53:44] [Minecraft:sh170 Info/24] : Java located at /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
+[13:53:44] [Minecraft:sh170 Info/24] : Using 'Fabric' compatibility mode.
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[13:53:45] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+[13:53:45] [main/INFO]: Mappings not present!
+[13:53:45] [main/INFO]: Loading 45 mods:
+	- fabric-api 0.166.0+26.3
+	   |-- fabric-advancement-api-v1 1.0.1+38c7a2d55d
+	   |-- fabric-api-base 2.0.6+fcdff87f5d
+	   |-- fabric-api-lookup-api-v1 2.0.24+3434d6d95d
+	   |-- fabric-biome-api-v1 20.2.0+423307765d
+	   |-- fabric-block-api-v1 3.1.0+0ae6f9115d
+	   |-- fabric-block-getter-api-v2 2.0.9+3434d6d95d
+	   |-- fabric-command-api-v2 3.1.2+fcdff87f5d
+	   |-- fabric-content-registries-v0 15.0.7+74ed1ea55d
+	   |-- fabric-convention-tags-v2 4.10.5+187b64905d
+	   |-- fabric-crash-report-info-v1 1.0.7+fcdff87f5d
+	   |-- fabric-creative-tab-api-v1 5.0.22+fcdff87f5d
+	   |-- fabric-data-attachment-api-v1 2.2.34+99fb1a765d
+	   |-- fabric-data-generation-api-v1 27.4.3+187b64905d
+	   |-- fabric-debug-api-v1 1.0.5+5af7744b5d
+	   |-- fabric-dimensions-v1 5.1.20+5af7744b5d
+	   |-- fabric-entity-events-v1 6.0.4+3434d6d95d
+	   |-- fabric-events-interaction-v0 5.3.10+b9b88df45d
+	   |-- fabric-game-rule-api-v1 4.0.10+3434d6d95d
+	   |-- fabric-item-api-v1 14.8.1+8f511c9f5d
+	   |-- fabric-lifecycle-events-v1 4.1.9+ffef5f675d
+	   |-- fabric-loot-api-v3 4.0.9+4068fd645d
+	   |-- fabric-menu-api-v1 2.0.31+ed66f0a35d
+	   |-- fabric-message-api-v1 7.1.0+3e5b46335d
+	   |-- fabric-networking-api-v1 6.4.1+c58129785d
+	   |-- fabric-object-builder-api-v1 24.1.13+e2f63d3e5d
+	   |-- fabric-particles-v1 5.0.28+3434d6d95d
+	   |-- fabric-permission-api-v1 1.0.8+fcdff87f5d
+	   |-- fabric-recipe-api-v1 10.0.12+b9b88df45d
+	   |-- fabric-registry-sync-v0 8.0.5+1ca9f6365d
+	   |-- fabric-rendering-fluids-v1 6.0.6+3434d6d95d
+	   |-- fabric-resource-conditions-api-v1 6.2.1+fd3b1d565d
+	   |-- fabric-resource-loader-v0 3.3.27+4fc5413f5d
+	   |-- fabric-resource-loader-v1 3.1.0+5af7744b5d
+	   |-- fabric-serialization-api-v1 2.0.7+74ed1ea55d
+	   |-- fabric-tag-api-v1 2.1.11+fcdff87f5d
+	   |-- fabric-transfer-api-v1 8.0.27+c8357e785d
+	   \-- fabric-transitive-access-wideners-v1 8.1.17+e2f63d3e5d
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 25
+	- lithium 0.26.3+mc26.3
+	- minecraft 26.3
+	- voicechat 2.6.27+26.3
+	   \-- voicechat_api 2.6.27
+[13:53:45] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[13:53:45] [main/INFO]: Loaded configuration file for Lithium: 170 options available, 0 override(s) found.
+[13:53:47] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[13:53:57] [main/INFO]: Compatibility version 20
+[13:53:57] [main/INFO]: Loading plugins
+[13:53:57] [main/INFO]: Loaded 0 plugin(s)
+[13:53:57] [main/INFO]: Initializing plugins
+[13:53:57] [main/INFO]: Initialized 0 plugin(s)
+[13:53:57] [main/WARN]: You specified a resource pack without providing a sha1 hash. Pack will be updated on the client only if you change the name of the pack.
+[13:53:57] [main/WARN]: resource-pack-id missing, using default of c489feb7-f26a-32c8-9e78-775b73640a39
+[13:53:57] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[13:54:00] [Worker-Main-2/INFO]: Loaded 1909 advancements
+[13:54:01] [Worker-Main-3/WARN]: Invalid path in datapack: lunareclipse.watching:function/THIS IS NOT A BUG IT IS INTENTIONAL - $FTF_DATAPACK.mcfunction, ignoring
+[13:54:01] [main/INFO]: Applied 0 biome modifications to 0 of 67 new biomes in 1.925 ms
+[13:54:01] [Server thread/INFO]: Starting minecraft server version 26.3
+[13:54:01] [Server thread/INFO]: Loading properties
+[13:54:01] [Server thread/INFO]: Default game type: SURVIVAL
+[13:54:01] [Server thread/INFO]: Generating keypair
+[13:54:01] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[13:54:02] [Server thread/INFO]: Preparing level "world"
+[13:54:02] [Server thread/INFO]: Loading 0 persistent chunks...
+[13:54:02] [Server thread/INFO]: Time elapsed: 13 ms
+[13:54:02] [Server thread/INFO]: Done (0.621s)! For help, type "help"
+[13:54:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[13:54:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[13:54:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[13:54:02] [VoiceChatServerThread/INFO]: Using server-ip as bind address: 0.0.0.0
+[13:54:02] [VoiceChatServerThread/INFO]: Voice chat server started at 0.0.0.0:24454
+[13:55:00] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[13:55:00] [Server thread/INFO]: spark tps<--[HERE]
+[13:59:00] [Minecraft Info/36]    : Application stop requested
+[13:59:00] [Server thread/INFO]: Stopping the server
+[13:59:00] [Server thread/INFO]: Stopping server
+[13:59:00] [Server thread/INFO]: Saving players
+[13:59:00] [Server thread/INFO]: Saving worlds
+[13:59:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[13:59:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[13:59:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[14:43:47] [Minecraft:sh170 Info/36] : Server woken from sleep by Login from 192.168.0.4
+[14:43:47] [Minecraft:sh170 Info/36] : Java located at /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
+[14:43:47] [Minecraft:sh170 Info/36] : Using 'Fabric' compatibility mode.
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[14:43:49] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+[14:43:49] [main/INFO]: Mappings not present!
+[14:43:49] [main/INFO]: Loading 45 mods:
+	- fabric-api 0.166.0+26.3
+	   |-- fabric-advancement-api-v1 1.0.1+38c7a2d55d
+	   |-- fabric-api-base 2.0.6+fcdff87f5d
+	   |-- fabric-api-lookup-api-v1 2.0.24+3434d6d95d
+	   |-- fabric-biome-api-v1 20.2.0+423307765d
+	   |-- fabric-block-api-v1 3.1.0+0ae6f9115d
+	   |-- fabric-block-getter-api-v2 2.0.9+3434d6d95d
+	   |-- fabric-command-api-v2 3.1.2+fcdff87f5d
+	   |-- fabric-content-registries-v0 15.0.7+74ed1ea55d
+	   |-- fabric-convention-tags-v2 4.10.5+187b64905d
+	   |-- fabric-crash-report-info-v1 1.0.7+fcdff87f5d
+	   |-- fabric-creative-tab-api-v1 5.0.22+fcdff87f5d
+	   |-- fabric-data-attachment-api-v1 2.2.34+99fb1a765d
+	   |-- fabric-data-generation-api-v1 27.4.3+187b64905d
+	   |-- fabric-debug-api-v1 1.0.5+5af7744b5d
+	   |-- fabric-dimensions-v1 5.1.20+5af7744b5d
+	   |-- fabric-entity-events-v1 6.0.4+3434d6d95d
+	   |-- fabric-events-interaction-v0 5.3.10+b9b88df45d
+	   |-- fabric-game-rule-api-v1 4.0.10+3434d6d95d
+	   |-- fabric-item-api-v1 14.8.1+8f511c9f5d
+	   |-- fabric-lifecycle-events-v1 4.1.9+ffef5f675d
+	   |-- fabric-loot-api-v3 4.0.9+4068fd645d
+	   |-- fabric-menu-api-v1 2.0.31+ed66f0a35d
+	   |-- fabric-message-api-v1 7.1.0+3e5b46335d
+	   |-- fabric-networking-api-v1 6.4.1+c58129785d
+	   |-- fabric-object-builder-api-v1 24.1.13+e2f63d3e5d
+	   |-- fabric-particles-v1 5.0.28+3434d6d95d
+	   |-- fabric-permission-api-v1 1.0.8+fcdff87f5d
+	   |-- fabric-recipe-api-v1 10.0.12+b9b88df45d
+	   |-- fabric-registry-sync-v0 8.0.5+1ca9f6365d
+	   |-- fabric-rendering-fluids-v1 6.0.6+3434d6d95d
+	   |-- fabric-resource-conditions-api-v1 6.2.1+fd3b1d565d
+	   |-- fabric-resource-loader-v0 3.3.27+4fc5413f5d
+	   |-- fabric-resource-loader-v1 3.1.0+5af7744b5d
+	   |-- fabric-serialization-api-v1 2.0.7+74ed1ea55d
+	   |-- fabric-tag-api-v1 2.1.11+fcdff87f5d
+	   |-- fabric-transfer-api-v1 8.0.27+c8357e785d
+	   \-- fabric-transitive-access-wideners-v1 8.1.17+e2f63d3e5d
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 25
+	- lithium 0.26.3+mc26.3
+	- minecraft 26.3
+	- voicechat 2.6.27+26.3
+	   \-- voicechat_api 2.6.27
+[14:43:49] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[14:43:49] [main/INFO]: Loaded configuration file for Lithium: 170 options available, 0 override(s) found.
+[14:43:50] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[14:44:00] [main/INFO]: Compatibility version 20
+[14:44:00] [main/INFO]: Loading plugins
+[14:44:00] [main/INFO]: Loaded 0 plugin(s)
+[14:44:00] [main/INFO]: Initializing plugins
+[14:44:00] [main/INFO]: Initialized 0 plugin(s)
+[14:44:00] [main/WARN]: You specified a resource pack without providing a sha1 hash. Pack will be updated on the client only if you change the name of the pack.
+[14:44:00] [main/WARN]: resource-pack-id missing, using default of c489feb7-f26a-32c8-9e78-775b73640a39
+[14:44:00] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[14:44:03] [Worker-Main-1/INFO]: Loaded 1909 advancements
+[14:44:03] [Worker-Main-2/WARN]: Invalid path in datapack: lunareclipse.watching:function/THIS IS NOT A BUG IT IS INTENTIONAL - $FTF_DATAPACK.mcfunction, ignoring
+[14:44:04] [main/INFO]: Applied 0 biome modifications to 0 of 67 new biomes in 2.209 ms
+[14:44:04] [Server thread/INFO]: Starting minecraft server version 26.3
+[14:44:04] [Server thread/INFO]: Loading properties
+[14:44:04] [Server thread/INFO]: Default game type: SURVIVAL
+[14:44:04] [Server thread/INFO]: Generating keypair
+[14:44:04] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[14:44:05] [Server thread/INFO]: Preparing level "world"
+[14:44:05] [Server thread/INFO]: Loading 0 persistent chunks...
+[14:44:05] [Server thread/INFO]: Time elapsed: 12 ms
+[14:44:05] [Server thread/INFO]: Done (0.530s)! For help, type "help"
+[14:44:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[14:44:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[14:44:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[14:44:05] [VoiceChatServerThread/INFO]: Using server-ip as bind address: 0.0.0.0
+[14:44:05] [VoiceChatServerThread/INFO]: Voice chat server started at 0.0.0.0:24454
+[14:45:00] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[14:45:00] [Server thread/INFO]: spark tps<--[HERE]
+[14:49:00] [Minecraft Info/32]    : Application stop requested
+[14:49:00] [Server thread/INFO]: Stopping the server
+[14:49:00] [Server thread/INFO]: Stopping server
+[14:49:00] [Server thread/INFO]: Saving players
+[14:49:00] [Server thread/INFO]: Saving worlds
+[14:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[14:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[14:49:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[17:41:33] [Minecraft:sh170 Info/40] : Server woken from sleep by Login from 192.168.0.4
+[17:41:33] [Minecraft:sh170 Info/40] : Java located at /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
+[17:41:33] [Minecraft:sh170 Info/40] : Using 'Fabric' compatibility mode.
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[17:41:34] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+[17:41:34] [main/INFO]: Mappings not present!
+[17:41:34] [main/INFO]: Loading 45 mods:
+	- fabric-api 0.166.0+26.3
+	   |-- fabric-advancement-api-v1 1.0.1+38c7a2d55d
+	   |-- fabric-api-base 2.0.6+fcdff87f5d
+	   |-- fabric-api-lookup-api-v1 2.0.24+3434d6d95d
+	   |-- fabric-biome-api-v1 20.2.0+423307765d
+	   |-- fabric-block-api-v1 3.1.0+0ae6f9115d
+	   |-- fabric-block-getter-api-v2 2.0.9+3434d6d95d
+	   |-- fabric-command-api-v2 3.1.2+fcdff87f5d
+	   |-- fabric-content-registries-v0 15.0.7+74ed1ea55d
+	   |-- fabric-convention-tags-v2 4.10.5+187b64905d
+	   |-- fabric-crash-report-info-v1 1.0.7+fcdff87f5d
+	   |-- fabric-creative-tab-api-v1 5.0.22+fcdff87f5d
+	   |-- fabric-data-attachment-api-v1 2.2.34+99fb1a765d
+	   |-- fabric-data-generation-api-v1 27.4.3+187b64905d
+	   |-- fabric-debug-api-v1 1.0.5+5af7744b5d
+	   |-- fabric-dimensions-v1 5.1.20+5af7744b5d
+	   |-- fabric-entity-events-v1 6.0.4+3434d6d95d
+	   |-- fabric-events-interaction-v0 5.3.10+b9b88df45d
+	   |-- fabric-game-rule-api-v1 4.0.10+3434d6d95d
+	   |-- fabric-item-api-v1 14.8.1+8f511c9f5d
+	   |-- fabric-lifecycle-events-v1 4.1.9+ffef5f675d
+	   |-- fabric-loot-api-v3 4.0.9+4068fd645d
+	   |-- fabric-menu-api-v1 2.0.31+ed66f0a35d
+	   |-- fabric-message-api-v1 7.1.0+3e5b46335d
+	   |-- fabric-networking-api-v1 6.4.1+c58129785d
+	   |-- fabric-object-builder-api-v1 24.1.13+e2f63d3e5d
+	   |-- fabric-particles-v1 5.0.28+3434d6d95d
+	   |-- fabric-permission-api-v1 1.0.8+fcdff87f5d
+	   |-- fabric-recipe-api-v1 10.0.12+b9b88df45d
+	   |-- fabric-registry-sync-v0 8.0.5+1ca9f6365d
+	   |-- fabric-rendering-fluids-v1 6.0.6+3434d6d95d
+	   |-- fabric-resource-conditions-api-v1 6.2.1+fd3b1d565d
+	   |-- fabric-resource-loader-v0 3.3.27+4fc5413f5d
+	   |-- fabric-resource-loader-v1 3.1.0+5af7744b5d
+	   |-- fabric-serialization-api-v1 2.0.7+74ed1ea55d
+	   |-- fabric-tag-api-v1 2.1.11+fcdff87f5d
+	   |-- fabric-transfer-api-v1 8.0.27+c8357e785d
+	   \-- fabric-transitive-access-wideners-v1 8.1.17+e2f63d3e5d
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 25
+	- lithium 0.26.3+mc26.3
+	- minecraft 26.3
+	- voicechat 2.6.27+26.3
+	   \-- voicechat_api 2.6.27
+[17:41:34] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[17:41:35] [main/INFO]: Loaded configuration file for Lithium: 170 options available, 0 override(s) found.
+[17:41:36] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[17:41:45] [main/INFO]: Compatibility version 20
+[17:41:45] [main/INFO]: Loading plugins
+[17:41:45] [main/INFO]: Loaded 0 plugin(s)
+[17:41:45] [main/INFO]: Initializing plugins
+[17:41:45] [main/INFO]: Initialized 0 plugin(s)
+[17:41:45] [main/WARN]: You specified a resource pack without providing a sha1 hash. Pack will be updated on the client only if you change the name of the pack.
+[17:41:45] [main/WARN]: resource-pack-id missing, using default of c489feb7-f26a-32c8-9e78-775b73640a39
+[17:41:46] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[17:41:49] [Worker-Main-2/INFO]: Loaded 1909 advancements
+[17:41:49] [Worker-Main-3/WARN]: Invalid path in datapack: lunareclipse.watching:function/THIS IS NOT A BUG IT IS INTENTIONAL - $FTF_DATAPACK.mcfunction, ignoring
+[17:41:50] [main/INFO]: Applied 0 biome modifications to 0 of 67 new biomes in 2.324 ms
+[17:41:50] [Server thread/INFO]: Starting minecraft server version 26.3
+[17:41:50] [Server thread/INFO]: Loading properties
+[17:41:50] [Server thread/INFO]: Default game type: SURVIVAL
+[17:41:50] [Server thread/INFO]: Generating keypair
+[17:41:50] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[17:41:50] [Server thread/INFO]: Preparing level "world"
+[17:41:51] [Server thread/INFO]: Loading 0 persistent chunks...
+[17:41:51] [Server thread/INFO]: Time elapsed: 14 ms
+[17:41:51] [Server thread/INFO]: Done (0.663s)! For help, type "help"
+[17:41:51] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:41:51] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[17:41:51] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[17:41:51] [VoiceChatServerThread/INFO]: Using server-ip as bind address: 0.0.0.0
+[17:41:51] [VoiceChatServerThread/INFO]: Voice chat server started at 0.0.0.0:24454
+[17:42:00] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[17:42:00] [Server thread/INFO]: spark tps<--[HERE]
+[17:43:00] [Minecraft Info/40]    : Application stop requested
+[17:43:00] [Server thread/INFO]: Stopping the server
+[17:43:00] [Server thread/INFO]: Stopping server
+[17:43:00] [Server thread/INFO]: Saving players
+[17:43:00] [Server thread/INFO]: Saving worlds
+[17:43:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:43:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[17:43:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[17:45:59] [Minecraft:sh170 Info/39] : Server woken from sleep by Login from 192.168.0.4
+[17:45:59] [Minecraft:sh170 Info/39] : Java located at /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
+[17:45:59] [Minecraft:sh170 Info/39] : Using 'Fabric' compatibility mode.
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[17:46:00] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+[17:46:00] [main/INFO]: Mappings not present!
+[17:46:00] [main/INFO]: Loading 45 mods:
+	- fabric-api 0.166.0+26.3
+	   |-- fabric-advancement-api-v1 1.0.1+38c7a2d55d
+	   |-- fabric-api-base 2.0.6+fcdff87f5d
+	   |-- fabric-api-lookup-api-v1 2.0.24+3434d6d95d
+	   |-- fabric-biome-api-v1 20.2.0+423307765d
+	   |-- fabric-block-api-v1 3.1.0+0ae6f9115d
+	   |-- fabric-block-getter-api-v2 2.0.9+3434d6d95d
+	   |-- fabric-command-api-v2 3.1.2+fcdff87f5d
+	   |-- fabric-content-registries-v0 15.0.7+74ed1ea55d
+	   |-- fabric-convention-tags-v2 4.10.5+187b64905d
+	   |-- fabric-crash-report-info-v1 1.0.7+fcdff87f5d
+	   |-- fabric-creative-tab-api-v1 5.0.22+fcdff87f5d
+	   |-- fabric-data-attachment-api-v1 2.2.34+99fb1a765d
+	   |-- fabric-data-generation-api-v1 27.4.3+187b64905d
+	   |-- fabric-debug-api-v1 1.0.5+5af7744b5d
+	   |-- fabric-dimensions-v1 5.1.20+5af7744b5d
+	   |-- fabric-entity-events-v1 6.0.4+3434d6d95d
+	   |-- fabric-events-interaction-v0 5.3.10+b9b88df45d
+	   |-- fabric-game-rule-api-v1 4.0.10+3434d6d95d
+	   |-- fabric-item-api-v1 14.8.1+8f511c9f5d
+	   |-- fabric-lifecycle-events-v1 4.1.9+ffef5f675d
+	   |-- fabric-loot-api-v3 4.0.9+4068fd645d
+	   |-- fabric-menu-api-v1 2.0.31+ed66f0a35d
+	   |-- fabric-message-api-v1 7.1.0+3e5b46335d
+	   |-- fabric-networking-api-v1 6.4.1+c58129785d
+	   |-- fabric-object-builder-api-v1 24.1.13+e2f63d3e5d
+	   |-- fabric-particles-v1 5.0.28+3434d6d95d
+	   |-- fabric-permission-api-v1 1.0.8+fcdff87f5d
+	   |-- fabric-recipe-api-v1 10.0.12+b9b88df45d
+	   |-- fabric-registry-sync-v0 8.0.5+1ca9f6365d
+	   |-- fabric-rendering-fluids-v1 6.0.6+3434d6d95d
+	   |-- fabric-resource-conditions-api-v1 6.2.1+fd3b1d565d
+	   |-- fabric-resource-loader-v0 3.3.27+4fc5413f5d
+	   |-- fabric-resource-loader-v1 3.1.0+5af7744b5d
+	   |-- fabric-serialization-api-v1 2.0.7+74ed1ea55d
+	   |-- fabric-tag-api-v1 2.1.11+fcdff87f5d
+	   |-- fabric-transfer-api-v1 8.0.27+c8357e785d
+	   \-- fabric-transitive-access-wideners-v1 8.1.17+e2f63d3e5d
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 25
+	- lithium 0.26.3+mc26.3
+	- minecraft 26.3
+	- voicechat 2.6.27+26.3
+	   \-- voicechat_api 2.6.27
+[17:46:00] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[17:46:01] [main/INFO]: Loaded configuration file for Lithium: 170 options available, 0 override(s) found.
+[17:46:02] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/amp/.ampdata/instances/teste-servidor01/Minecraft/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[17:46:11] [main/INFO]: Compatibility version 20
+[17:46:11] [main/INFO]: Loading plugins
+[17:46:11] [main/INFO]: Loaded 0 plugin(s)
+[17:46:11] [main/INFO]: Initializing plugins
+[17:46:11] [main/INFO]: Initialized 0 plugin(s)
+[17:46:11] [main/WARN]: You specified a resource pack without providing a sha1 hash. Pack will be updated on the client only if you change the name of the pack.
+[17:46:11] [main/WARN]: resource-pack-id missing, using default of c489feb7-f26a-32c8-9e78-775b73640a39
+[17:46:12] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[17:46:15] [Worker-Main-3/INFO]: Loaded 1909 advancements
+[17:46:15] [Worker-Main-2/WARN]: Invalid path in datapack: lunareclipse.watching:function/THIS IS NOT A BUG IT IS INTENTIONAL - $FTF_DATAPACK.mcfunction, ignoring
+[17:46:16] [main/INFO]: Applied 0 biome modifications to 0 of 67 new biomes in 1.992 ms
+[17:46:16] [Server thread/INFO]: Starting minecraft server version 26.3
+[17:46:16] [Server thread/INFO]: Loading properties
+[17:46:16] [Server thread/INFO]: Default game type: SURVIVAL
+[17:46:16] [Server thread/INFO]: Generating keypair
+[17:46:17] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[17:46:17] [Server thread/INFO]: Preparing level "world"
+[17:46:17] [Server thread/INFO]: Loading 0 persistent chunks...
+[17:46:17] [Server thread/INFO]: Time elapsed: 21 ms
+[17:46:17] [Server thread/INFO]: Done (0.609s)! For help, type "help"
+[17:46:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:46:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[17:46:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[17:46:18] [VoiceChatServerThread/INFO]: Using server-ip as bind address: 0.0.0.0
+[17:46:18] [VoiceChatServerThread/INFO]: Voice chat server started at 0.0.0.0:24454
+[17:46:22] [Minecraft Services Discovery/WARN]: Failed to connect
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://discovery.minecraftservices.com/minecraft/client due to discovery.minecraftservices.com
+	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.readServiceResponse(MinecraftClient.java:151)
+	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.getWithEtag(MinecraftClient.java:81)
+	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:65)
+	at knot//com.mojang.authlib.services.MinecraftServicesDiscoveryService.lambda$createDiscoverySupplier$1(MinecraftServicesDiscoveryService.java:76)
+	at knot//com.mojang.authlib.services.RetryableFetch$1.run(RetryableFetch.java:42)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:309)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:569)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:307)
+	at java.base/java.net.Socket.connect(Socket.java:659)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:161)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:524)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:612)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:207)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:289)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1012)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:903)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:876)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1380)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1306)
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:493)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307)
+	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.readServiceResponse(MinecraftClient.java:130)
+	... 10 more
+[17:46:22] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[17:46:22] [Minecraft Services Discovery/WARN]: Failed to connect
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+	at knot//com.mojang.authlib.services.MinecraftServicesDiscoveryService.getEndpoint(MinecraftServicesDiscoveryService.java:139)
+	at knot//com.mojang.authlib.services.MinecraftServicesDiscoveryService.getUrl(MinecraftServicesDiscoveryService.java:125)
+	at knot//com.mojang.authlib.services.MinecraftServicesDiscoveryService.lambda$getServicesKeySet$2(MinecraftServicesDiscoveryService.java:117)
+	at knot//com.mojang.authlib.services.RetryableFetch$1.run(RetryableFetch.java:40)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:309)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[17:46:22] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[17:46:22] [Minecraft Services Discovery/WARN]: Failed to connect
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+	at knot//com.mojang.authlib.services.MinecraftServicesDiscoveryService.getEndpoint(MinecraftServicesDiscoveryService.java:139)
+	at knot//com.mojang.authlib.services.MinecraftServicesDiscoveryService.getUrl(MinecraftServicesDiscoveryService.java:125)
+	at knot//com.mojang.authlib.services.MinecraftServicesDiscoveryService.lambda$getServicesKeySet$2(MinecraftServicesDiscoveryService.java:117)
+	at knot//com.mojang.authlib.services.RetryableFetch$1.run(RetryableFetch.java:40)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:309)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[17:46:22] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4215ms or 84 ticks behind
+[17:47:00] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[17:47:00] [Server thread/INFO]: spark tps<--[HERE]
+[17:47:16] [User Authenticator #1/WARN]: Services are unavailable, unable to fetch uri for SESSION/verify
+[17:47:16] [User Authenticator #1/INFO]: Disconnecting Manel_Croft (/192.168.0.4:49512): Authentication servers are down. Please try again later. Sorry!
+[17:47:16] [User Authenticator #1/ERROR]: Couldn't verify username because servers are unavailable
+[17:47:16] [Server thread/INFO]: Manel_Croft (/192.168.0.4:49512) lost connection: Authentication servers are down. Please try again later. Sorry!
+[17:47:26] [User Authenticator #2/INFO]: UUID of player Manel_Croft is e447c6a3-5adc-4dd7-8d14-93ae78b75cec
+[17:47:32] [Server thread/INFO]: Manel_Croft[/192.168.0.4:43406] logged in with entity id 46 at (-765.2436778705672, 73.0, 607.013186544719)
+[17:47:32] [Server thread/INFO]: Manel_Croft joined the game
+[17:48:02] [Server thread/INFO]: Manel_Croft lost connection: Timed out
+[17:48:02] [Server thread/INFO]: Manel_Croft left the game
+[17:48:02] [Server thread/INFO]: Disconnecting client Manel_Croft
+[17:48:33] [User Authenticator #3/INFO]: UUID of player Manel_Croft is e447c6a3-5adc-4dd7-8d14-93ae78b75cec
+[17:49:04] [Server thread/INFO]: Manel_Croft (e447c6a3-5adc-4dd7-8d14-93ae78b75cec) lost connection: Timed out
+[17:51:24] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2137ms or 42 ticks behind
+[17:52:09] [User Authenticator #4/INFO]: Disconnecting Manel_Croft (/192.168.0.4:54564): Authentication servers are down. Please try again later. Sorry!
+[17:52:09] [User Authenticator #4/ERROR]: Couldn't verify username because servers are unavailable
+[17:52:09] [Server thread/INFO]: Manel_Croft (/192.168.0.4:54564) lost connection: Authentication servers are down. Please try again later. Sorry!
+[17:54:00] [Minecraft Info/43]    : Application stop requested
+[17:54:00] [Server thread/INFO]: Stopping the server
+[17:54:00] [Server thread/INFO]: Stopping server
+[17:54:00] [Server thread/INFO]: Saving players
+[17:54:00] [Server thread/INFO]: Saving worlds
+[17:54:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:54:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[17:54:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[17:59:24] [System Activity/44]   : Authentication attempt for user sh170 from 127.0.0.1
+[17:59:24] [System Activity/44]   : Authentication success
+[17:59:25] [System:sh170 Info/43] : Checking for AMP updates...
+[17:59:25] [System:sh170 Info/43] : AMP is up to date.
+[17:59:40] [Minecraft:sh170 Error/47] : TaskCanceledException
+[17:59:40] [Minecraft:sh170 Error/47] : [0] (TaskCanceledException) : The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing.
+[17:59:40] [Minecraft:sh170 Error/47] :    at Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at Net.Http.HttpClient.GetStringAsyncCore(HttpRequestMessage request, CancellationToken cancellationToken)
+   at MinecraftModule.UpdateManager.GetOfficialUpdateData()
+[17:59:40] [Minecraft:sh170 Error/47] : TimeoutException
+[17:59:40] [Minecraft:sh170 Error/47] : [1] (TimeoutException) : The operation was canceled.
+[17:59:40] [Minecraft:sh170 Error/47] : TaskCanceledException
+[17:59:40] [Minecraft:sh170 Error/47] : [2] (TaskCanceledException) : The operation was canceled.
+[17:59:40] [Minecraft:sh170 Error/47] :    at Net.Http.HttpConnection.ContentLengthReadStream.CompleteCopyToAsync(Task copyTask, CancellationToken cancellationToken)
+   at Net.Http.HttpClient.GetStringAsyncCore(HttpRequestMessage request, CancellationToken cancellationToken)
+[17:59:40] [Minecraft:sh170 Error/47] : IOException
+[17:59:40] [Minecraft:sh170 Error/47] : [3] (IOException) : Unable to read data from the transport connection: Operation canceled.
+[17:59:40] [Minecraft:sh170 Error/47] :    at Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at Net.Http.HttpConnection.FillAsync(Boolean async)
+   at Net.Http.HttpConnection.CopyToContentLengthAsync(Stream destination, Boolean async, UInt64 length, Int32 bufferSize, CancellationToken cancellationToken)
+   at Net.Http.HttpConnection.ContentLengthReadStream.CompleteCopyToAsync(Task copyTask, CancellationToken cancellationToken)
+[17:59:40] [Minecraft:sh170 Error/47] : SocketException
+[17:59:40] [Minecraft:sh170 Error/47] : [4] (SocketException) : Operation canceled
+[17:59:40] [System:sh170 Warning/47] : Slow response: MinecraftModule.RefreshVersionListsIfStale took 15143ms to complete.
+[18:01:34] [Core:sh170 Activity/43] : Stopping the application.
+[18:01:35] [Core:sh170 Activity/43] : Stopping the application.
+[18:01:35] [Minecraft:sh170 Info/43] : Application stop requested
+[18:04:00] [System Activity/43]   : Authentication attempt for user sh170 from 127.0.0.1
+[18:04:00] [System Activity/43]   : Authentication success
+[18:04:44] [System Activity/49]   : Authentication attempt for user sh170 from 127.0.0.1
+[18:04:44] [System Activity/49]   : Authentication success
+[19:37:00] [System Info/40]       : Checking for AMP updates...
+[19:37:00] [System Info/50]       : AMP is up to date.

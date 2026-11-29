@@ -1,0 +1,19 @@
+services:
+  mc-log-dashboard:
+    build: .
+    container_name: mc-log-dashboard
+    # So o lado do container: o Docker escolhe uma porta livre no host
+    # (evita conflito com o container que ja usa 8080).
+    # Para descobrir a porta escolhida:
+    #   docker compose port mc-log-dashboard 8000
+    ports:
+      - "8000"
+    volumes:
+      # troque o caminho a esquerda pela pasta "logs" do seu servidor
+      # Minecraft (a pasta que contem o latest.log). Caminho relativo a esta
+      # pasta do projeto; use um caminho absoluto se os logs ficarem fora dela.
+      - ./sample-logs:/app/logs:ro
+      # guarda os links uteis que voce adicionar pelo site; fica no
+      # computador mesmo que o container seja recriado.
+      - ./data:/app/data
+    restart: unless-stopped

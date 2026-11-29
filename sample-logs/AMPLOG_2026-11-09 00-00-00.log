@@ -1,0 +1,16 @@
+﻿[00:00:00] [Core Info] : Rollover from previous log file: /home/amp/.ampdata/instances/teste-servidor01/AMP_Logs/AMPLOG_2026-11-08 05-11-21.log
+[00:00:00] [System Activity/40]   : Creating Backup: Scheduled Backup
+[00:00:00] [Server thread/INFO]: Saving the game (this may take a moment!)
+[00:00:00] [Server thread/INFO]: Saved the game
+[00:00:00] [Server thread/INFO]: Automatic saving is now disabled
+[00:00:06] [Server thread/INFO]: Automatic saving is now enabled
+[00:12:39] [System Activity/32]   : Authentication attempt for user sh170 from 127.0.0.1
+[00:12:39] [System Activity/24]   : Authentication success
+[00:12:39] [System:sh170 Info/34] : Checking for AMP updates...
+[00:12:39] [System:sh170 Info/33] : AMP is up to date.
+[03:50:00] [System Info/34]       : Checking for AMP updates...
+[03:50:00] [System Info/36]       : AMP is up to date.
+[09:50:00] [System Info/37]       : Checking for AMP updates...
+[09:50:00] [System Info/37]       : AMP is up to date.
+[15:50:00] [System Info/25]       : Checking for AMP updates...
+[15:50:00] [System Info/6]        : AMP is up to date.
