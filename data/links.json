@@ -1,1 +1,12 @@
-[]
+[
+    {
+        "id":1,
+        "tiltle": "Seed Map",
+        "url": "https://www.chunkbase.com/apps/seed-map#seed=-8406664823379341199&platform=java_26_3&dimension=overworld&x=-701&z=360&zoom=0.268"
+    },
+    {
+        "id":2,
+        "tiltle": "MCPacks - Aquele",
+        "url": "https://mcpacks.dev/pack/cfba6be3-8b07-441e-9e0e-ece31158e519/manage"
+    }
+]
